@@ -20,22 +20,22 @@
 
 ---
 
-## 🌟 项目简介 / Overview
+## 🌟 项目简介 / Overview (`v1.1`)
 
-- **🇨🇳 中文**：`video-reverse-replicate` 是面向 **Google Antigravity** 的全局视频反推与商品复刻技能（默认针对 **即梦 Seedance 2.5** 优化）。它自动调用 `ffprobe` + `ffmpeg` 进行 **`0.03s` 单帧级硬切点检测**与 **`4fps` 分镜网格抽帧**，按**「时间 + 机位 + 动作方向 + 接触」**纯物理法则反推爆款视频，并支持一键替换为你上传的**任意产品与模特**——内置**服装/箱包/美妆物理结构校准、资深买手级潮流全身配装、全时长智能适配（`<14s` 原长直出 / `>16s` 浓缩 16s 单条）以及单框一体化负面提示词**。
-- **🇬🇧 English**: `video-reverse-replicate` is a global **Google Antigravity** skill purpose-built for **Seedance 2.5 (Dreamina)** and multimodal video models. Powered by automated `ffprobe` + `ffmpeg` **`0.03s` frame-accurate cut detection** and **`4fps` storyboard contact sheets**, it deconstructs any viral clip into pure physical choreography (`Time + Camera + Action Direction + Contact`) and seamlessly swaps in **any uploaded product SKU and human model**—complete with **fastener/cuff physical recalibration, trend-driven fashion buyer outfit styling, smart duration adaptation, and unified single-box negative constraints**.
+- **🇨🇳 中文**：`video-reverse-replicate` 是面向 **Google Antigravity** 的全局视频反推与商品复刻技能（默认针对 **即梦 Seedance 2.5** 优化）。**支持双输入源**：既能对**参考视频（`.mp4`）**自动调用 `ffprobe` + `ffmpeg` 进行 **`0.03s` 单帧级硬切检测**与 **`4fps` 分镜抽帧**，也能直接**诊断并改写现成 AI 视频提示词/分镜脚本**，将其无缝替换为你上传的**任意产品（上装/下装/裙装/鞋包/美妆）与模特**——内置**上下装跨品类景别重构（上衣半身模板自动转下装全景）、物理结构校准、买手级潮流三色配装、旧模特特征彻底洗净与单框一体化负面提示词**。
+- **🇬🇧 English**: `video-reverse-replicate` (`v1.1`) is a global **Google Antigravity** skill purpose-built for **Seedance 2.5 (Dreamina)**. Supporting **dual input sources**—both **reference videos (`.mp4`)** via automated `0.03s` `ffmpeg` hard-cut detection & `4fps` storyboards, AND **existing AI video prompts/scripts**—it seamlessly swaps in **any uploaded product SKU (tops, bottoms, dresses, bags, beauty) and human model**, complete with **Top↔Bottom framing recalibration, fastener/cuff physical calibration, trend-driven fashion buyer styling, old-trait purging, and unified single-box negative constraints**.
 
 ---
 
-## 🎥 内置原视频与实战案例展示 / Included Reference Video & Worked Cases
+## 🎥 内置原视频与 4 套实战案例展示 / Included Reference Video & Worked Cases
 
 > 🎬 **仓库内置完整参考原视频（点击在线查看或下载 `.mp4`）/ Full Original Reference Video (`.mp4` in Repo)**:
 > 👉 [**`examples/demo_video/reference_video.mp4`**](./examples/demo_video/reference_video.mp4) (`576×1024`, `9:16`, `30 fps`, `20.30s`, `3.08 MB`)
 
-| 原片动态预览<br>Reference Video (GIF) | 案例 1：纽扣格纹法兰绒衬衫<br>Case 1: Button Flannel Shirt (`@图1`) | 案例 2：Y2K 套头 34 号七分袖球衣<br>Case 2: Y2K Pullover Jersey (`@图1`) | 替换真人头巾模特<br>Uploaded Model (`@图2`) |
+| 原片动态预览<br>Ref Video (GIF) | 案例 1：纽扣法兰绒衬衫<br>Case 1: Flannel Shirt | 案例 2：Y2K 套头 34 号球衣<br>Case 2: Y2K Pullover Jersey | 案例 3 (`v1.1`)：现成上衣提示词改高腰西装阔腿裤<br>Case 3: Prompt Adapt → Wide-Leg Trousers |
 | :---: | :---: | :---: | :---: |
-| <img src="./assets/reference_video_preview.gif" width="195" /> | <img src="./assets/case1_flannel_shirt.jpg" width="195" /> | <img src="./assets/case2_pink_jersey_34.jpg" width="195" /> | <img src="./assets/model_hijab.jpg" width="195" /> |
-| [📄 12 镜双语拉片表<br>12-Shot Breakdown](./examples/case0_pure_reverse_breakdown.md) | [📄 案例 1 双语 16s 提示词<br>Case 1 16s Prompt](./examples/case1_plaid_shirt_16s.md) | [📄 案例 2 买手潮流配装提示词<br>Case 2 Y2K Styled Prompt](./examples/case2_y2k_pink_jersey_16s.md) | 露脸微笑构图 + 内搭长袖统一<br>Full-face smile + sleeve sync |
+| <img src="./assets/reference_video_preview.gif" width="175" /> | <img src="./assets/case1_flannel_shirt.jpg" width="175" /> | <img src="./assets/case2_pink_jersey_34.jpg" width="175" /> | <img src="./assets/case3_mocha_trousers.jpg" width="175" /> |
+| [📄 12 镜双语拉片表<br>12-Shot Breakdown](./examples/case0_pure_reverse_breakdown.md) | [📄 案例 1 双语提示词<br>Case 1 16s Prompt](./examples/case1_plaid_shirt_16s.md) | [📄 案例 2 潮流配装提示词<br>Case 2 Y2K Prompt](./examples/case2_y2k_pink_jersey_16s.md) | [📄 案例 3 跨类重构双语提示词<br>Case 3 Trousers Prompt](./examples/case3_boutique_mocha_trousers.md) |
 
 ---
 
@@ -107,7 +107,8 @@ bash ./install.sh
 | **3. 全套多单品货盘替换**<br>*Full Multi-SKU Outfit Swap* | `视频.mp4` + `上装(@图1)` + `下装(@图2)` + `模特(@图3)` | `/video-reverse-replicate 全部换成我上传的这套上下装和模特` | `/video-reverse-replicate Replace the entire outfit and model with my uploaded items` |
 | **4. 指定下装款式或自定义秒数**<br>*Custom Styling or Custom Duration* | `视频.mp4` + `上装(@图1)` + `模特(@图2)` | `/video-reverse-replicate 换成我的产品和模特，配纯白降落伞工装阔腿裤，做成 15 秒` | `/video-reverse-replicate Swap in my product and model, pair with white parachute cargo pants, make it 15s` |
 | **5. 纯拆解原片（不换产品）**<br>*Pure Viral Video Breakdown* | `视频.mp4` | `/video-reverse-replicate 反推这条视频的提示词` | `/video-reverse-replicate Reverse-engineer the prompt for this video` |
-| **6. 批量反推 `./refs/` 目录**<br>*Batch Folder Reverse (`tasks.md`)* | 将多条视频放入工作区 `./refs/` | `/video-reverse-replicate 批量反推 ./refs/ 下的视频并生成 tasks.md` | `/video-reverse-replicate Batch reverse all videos in ./refs/ and generate tasks.md` |
+| **6. 现成提示词/脚本改款 (`v1.1` 新增)**<br>*Adapt Existing AI Video Prompt* | `产品图(@图1)` + `模特图(@图2)`（无需原视频） | `[粘贴别人的提示词] 把这个提示词换成我的产品和模特` | `[Paste existing prompt] Adapt this prompt to my uploaded product and model` |
+| **7. 批量反推 `./refs/` 目录**<br>*Batch Folder Reverse (`tasks.md`)* | 将多条视频放入工作区 `./refs/` | `/video-reverse-replicate 批量反推 ./refs/ 下的视频并生成 tasks.md` | `/video-reverse-replicate Batch reverse all videos in ./refs/ and generate tasks.md` |
 
 ---
 
@@ -172,7 +173,8 @@ video-reverse-replicate/
     │   └── reference_video.mp4               # 完整高清参考原视频 (Full 20.30s Reference MP4)
     ├── case0_pure_reverse_breakdown.md       # 实战案例 0：原片 12 镜双语帧级拆解表
     ├── case1_plaid_shirt_16s.md              # 实战案例 1：纽扣法兰绒衬衫 + 头巾模特 (双语 16s 单框提示词)
-    └── case2_y2k_pink_jersey_16s.md          # 实战案例 2：Y2K 套头球衣 + 买手潮流牛仔配装 (双语 16s 单框提示词)
+    ├── case2_y2k_pink_jersey_16s.md          # 实战案例 2：Y2K 套头球衣 + 买手潮流牛仔配装 (双语 16s 单框提示词)
+    └── case3_boutique_mocha_trousers.md      # 实战案例 3 (v1.1)：现成上衣提示词跨类改高腰双褶西装阔腿裤 (双语单框提示词)
 ```
 
 ---

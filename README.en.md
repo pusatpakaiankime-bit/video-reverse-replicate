@@ -70,6 +70,9 @@ Drag your files into Antigravity chat and send:
 - **Pure Viral Video Breakdown**
   - Attach: `reference.mp4`
   - Send: `/video-reverse-replicate Reverse-engineer the prompt for this video`
+- **Adapt an Existing AI Video Prompt (`v1.1` New — No Video Needed, Supports Top↔Bottom Recalibration)**
+  - Attach: `Product (@Image1)` + `Model (@Image2)`
+  - Send: `[Paste existing prompt] Adapt this prompt to my uploaded product and model` (see [Case 3: Top Template → High-Waisted Pleated Wide-Leg Trousers](./examples/case3_boutique_mocha_trousers.md))
 - **Batch Folder Reverse (`./refs/`)**
   - Send: `/video-reverse-replicate Batch reverse all videos in ./refs/ and generate tasks.md`
 

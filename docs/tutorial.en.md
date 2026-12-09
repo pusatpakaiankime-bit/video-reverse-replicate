@@ -72,7 +72,8 @@ You can trigger the skill explicitly with **`/video-reverse-replicate`** or via 
 | **③ Swap Full Outfit Inventory** | `reference.mp4` + `Top (@Image1)` + `Pants (@Image2)` + `Bag (@Image3)` + `Model (@Image4)` | `/video-reverse-replicate Replace the entire outfit and model with my uploaded items` | Locks 100% of your uploaded SKU set across every shot |
 | **④ Custom Bottoms or Custom Duration** | `reference.mp4` + `Top (@Image1)` + `Model (@Image2)` | `/video-reverse-replicate Swap in my product and model, pair with crisp white parachute cargo pants, make it 15s` | Follows your exact specified styling & target duration |
 | **⑤ Pure Viral Video Breakdown** | `reference.mp4` | `/video-reverse-replicate Reverse-engineer the prompt for this video` | Outputs 7-dimension frame-level shot table + pure replication prompt |
-| **⑥ Batch Folder Reverse (`./refs/`)** | *(Place videos inside `./refs/` in workspace)* | `/video-reverse-replicate Batch reverse all videos in ./refs/ and generate tasks.md` | Saves per-video breakdowns to `./reverse/[video_name]/`, generates `tasks.md`, and pauses for cost/task approval |
+| **⑥ Adapt Existing AI Video Prompt (`v1.1` New)** | `Product (@Image1)` + `Model (@Image2)` (No video needed) | `[Paste existing prompt] Adapt this prompt to my uploaded product and model` | Diagnoses & upgrades Top↔Bottom framing (e.g. waist-up cardigan template → full-length wide-leg trousers), purges old model traits, outputs 16s & full-length single-box prompts (see [Case 3](../examples/case3_boutique_mocha_trousers.md)) |
+| **⑦ Batch Folder Reverse (`./refs/`)** | *(Place videos inside `./refs/` in workspace)* | `/video-reverse-replicate Batch reverse all videos in ./refs/ and generate tasks.md` | Saves per-video breakdowns to `./reverse/[video_name]/`, generates `tasks.md`, and pauses for cost/task approval |
 
 ---
 

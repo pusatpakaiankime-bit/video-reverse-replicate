@@ -70,6 +70,9 @@ git clone https://github.com/pusatpakaiankime-bit/video-reverse-replicate.git ~/
 - **纯反推原视频**
   - 附件：`参考视频.mp4`
   - 指令：`/video-reverse-replicate 反推这条视频的提示词`
+- **现成 AI 视频提示词改款（`v1.1` 新增：无需原视频，支持上衣模板改卖裤装/裙装）**
+  - 附件：`产品图(@图1)` + `模特图(@图2)`
+  - 指令：`[直接粘贴别人的提示词] 把这个提示词换成我的产品和模特`（参见 [案例 3：女装店上衣模板跨类重构为卡其棕高腰双褶西装阔腿裤](./examples/case3_boutique_mocha_trousers.md)）
 - **批量反推 `./refs/` 目录**
   - 指令：`/video-reverse-replicate 批量反推 ./refs/ 下的参考视频并生成 tasks.md`
 
