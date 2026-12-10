@@ -108,7 +108,9 @@ bash ./install.sh
 | **4. 指定下装款式或自定义秒数**<br>*Custom Styling or Custom Duration* | `视频.mp4` + `上装(@图1)` + `模特(@图2)` | `/video-reverse-replicate 换成我的产品和模特，配纯白降落伞工装阔腿裤，做成 15 秒` | `/video-reverse-replicate Swap in my product and model, pair with white parachute cargo pants, make it 15s` |
 | **5. 纯拆解原片（不换产品）**<br>*Pure Viral Video Breakdown* | `视频.mp4` | `/video-reverse-replicate 反推这条视频的提示词` | `/video-reverse-replicate Reverse-engineer the prompt for this video` |
 | **6. 现成提示词/脚本改款 (`v1.1` 新增)**<br>*Adapt Existing AI Video Prompt* | `产品图(@图1)` + `模特图(@图2)`（无需原视频） | `[粘贴别人的提示词] 把这个提示词换成我的产品和模特` | `[Paste existing prompt] Adapt this prompt to my uploaded product and model` |
-| **7. 批量反推 `./refs/` 目录**<br>*Batch Folder Reverse (`tasks.md`)* | 将多条视频放入工作区 `./refs/` | `/video-reverse-replicate 批量反推 ./refs/ 下的视频并生成 tasks.md` | `/video-reverse-replicate Batch reverse all videos in ./refs/ and generate tasks.md` |
+| **7. 免视频直调内置模版 (`v1.2` 新增)**<br>*Zero-Video Built-in Viral Presets* | 仅传 `产品图(@图1)` + `模特图(@图2)`（连视频和提示词都不用传） | `/video-reverse-replicate 用模版1`（居家拆细节+360°转圈）或 `用模版2`（女装店打包+出街走秀） | `/video-reverse-replicate Use Template 1` (Home Detail + 360 Spin) or `Use Template 2` (Boutique + Street Walk) |
+| **8. 把新片沉淀进模版库 (`v1.2` 新增)**<br>*Save New Viral Video as Preset* | （在任意一次反推完成后发送） | `把这个新玩法存成模版3` | `Save this choreography as Template 3` |
+| **9. 批量反推 `./refs/` 目录**<br>*Batch Folder Reverse (`tasks.md`)* | 将多条视频放入工作区 `./refs/` | `/video-reverse-replicate 批量反推 ./refs/ 下的视频并生成 tasks.md` | `/video-reverse-replicate Batch reverse all videos in ./refs/ and generate tasks.md` |
 
 ---
 
@@ -155,7 +157,9 @@ video-reverse-replicate/
 │   └── analyze_video.sh                      # macOS / Linux 跨平台拉片抽帧脚本
 ├── references/
 │   ├── physical_calibration.md               # 跨品类物理结构校准与买手潮流配装手册 (中文)
-│   └── physical_calibration.en.md            # Physical Calibration & Fashion Styling Manual (EN)
+│   ├── physical_calibration.en.md            # Physical Calibration & Fashion Styling Manual (EN)
+│   ├── preset_templates.md                   # 内置快捷爆款模版库：模版1居家拆细节 / 模版2女装店出街 + 无限扩展 (中文)
+│   └── preset_templates.en.md                # Built-in Viral Preset Templates Library (EN)
 ├── docs/
 │   ├── tutorial.zh-CN.md                     # 中文保姆级图文实操教程
 │   └── tutorial.en.md                        # English Illustrated Step-by-Step Tutorial
