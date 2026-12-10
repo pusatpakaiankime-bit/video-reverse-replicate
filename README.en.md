@@ -73,9 +73,9 @@ Drag your files into Antigravity chat and send:
 - **Adapt an Existing AI Video Prompt (`v1.1` New — No Video Needed, Supports Top↔Bottom Recalibration)**
   - Attach: `Product (@Image1)` + `Model (@Image2)`
   - Send: `[Paste existing prompt] Adapt this prompt to my uploaded product and model` (see [Case 3: Top Template → High-Waisted Pleated Wide-Leg Trousers](./examples/case3_boutique_mocha_trousers.md))
-- **Zero-Video Built-in Viral Presets (`v1.2` New — No Video or Source Prompt Needed!)**
-  - Attach: Only `Product (@Image1)` + `Model (@Image2)`
-  - Send: `/video-reverse-replicate Use Template 1` (*Home Detail Fast-Cut + 360° Spin*) or `/video-reverse-replicate Use Template 2` (*Boutique Packing + Street Walk*); after reversing any new clip, say **`Save this as Template 3`** to permanently expand [`references/preset_templates.en.md`](./references/preset_templates.en.md)!
+- **Zero-Video Built-in Viral Presets (`v1.3` Upgraded — Includes `Template 3` Mirror-Selfie `ABA` Matrix & Exclusive Text-Free Room Plate `@Image3`!)**
+  - Attach: `Product (@Image1)` + `Model (@Image2)` (plus optional [`resources/studio_mirror_bg_1080x1920.png`](./resources/studio_mirror_bg_1080x1920.png) as `@Image3` for `Template 3`)
+  - Send: `/video-reverse-replicate Use Template 1` (*Safety-Hardened Home Detail + Half-Turn*), `/video-reverse-replicate Use Template 2` (*Boutique Packing + Street Walk*), or **`/video-reverse-replicate Use Template 3`** (*Minimalist Studio Mirror-Selfie `ABA` 6-Persona Matrix*, see [Case 4](./examples/case4_template3_mirror_selfie_matrix.md))!
 - **Batch Folder Reverse (`./refs/`)**
   - Send: `/video-reverse-replicate Batch reverse all videos in ./refs/ and generate tasks.md`
 

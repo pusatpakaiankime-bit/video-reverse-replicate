@@ -20,10 +20,19 @@
 
 ---
 
-## 🌟 项目简介 / Overview (`v1.1`)
+## 🌟 项目简介 / Overview (`v1.3` Anti-Glitch & Mirror-Selfie Matrix Edition)
 
-- **🇨🇳 中文**：`video-reverse-replicate` 是面向 **Google Antigravity** 的全局视频反推与商品复刻技能（默认针对 **即梦 Seedance 2.5** 优化）。**支持双输入源**：既能对**参考视频（`.mp4`）**自动调用 `ffprobe` + `ffmpeg` 进行 **`0.03s` 单帧级硬切检测**与 **`4fps` 分镜抽帧**，也能直接**诊断并改写现成 AI 视频提示词/分镜脚本**，将其无缝替换为你上传的**任意产品（上装/下装/裙装/鞋包/美妆）与模特**——内置**上下装跨品类景别重构（上衣半身模板自动转下装全景）、物理结构校准、买手级潮流三色配装、旧模特特征彻底洗净与单框一体化负面提示词**。
-- **🇬🇧 English**: `video-reverse-replicate` (`v1.1`) is a global **Google Antigravity** skill purpose-built for **Seedance 2.5 (Dreamina)**. Supporting **dual input sources**—both **reference videos (`.mp4`)** via automated `0.03s` `ffmpeg` hard-cut detection & `4fps` storyboards, AND **existing AI video prompts/scripts**—it seamlessly swaps in **any uploaded product SKU (tops, bottoms, dresses, bags, beauty) and human model**, complete with **Top↔Bottom framing recalibration, fastener/cuff physical calibration, trend-driven fashion buyer styling, old-trait purging, and unified single-box negative constraints**.
+- **🇨🇳 中文**：`video-reverse-replicate` (`v1.3`) 是面向 **Google Antigravity** 的全局视频反推与零翻车商品复刻技能（默认针对 **即梦 Seedance 2.5** 优化）。支持**三输入源**：① 参考视频（`.mp4`/链接）`0.03s` `ffmpeg` 硬切检测与 `4fps` 抽帧、② 现成 AI 视频提示词跨类诊断改写、③ **免视频直调 3 大内置爆款模版库（含源自 9 条爆款拉片的 `模版3` 极简买手客厅全身镜对镜自拍 `ABA` 6 人设矩阵 + 专属无字 `1080×1920` 空镜背景底座 `@图3`）**。同时内置**四大真机实测防穿帮护栏**：无背面图禁 360° 转背（防前胸印花贴后背拧头）、双手物理锚定（防空手鸡爪断指）、单侧右缘同源伸手（防左右双人隔空提衣）、宽肩衣架撑肩（防软衣塌缩成童装）。
+- **🇬🇧 English**: `video-reverse-replicate` (`v1.3`) is a global **Google Antigravity** skill purpose-built for **Seedance 2.5 (Dreamina)**. Supporting **triple input modes**—① reference videos (`.mp4`/URL) via `0.03s` `ffmpeg` cut detection & `4fps` storyboards, ② existing AI video prompts/scripts, and ③ **zero-video built-in viral presets (including `Template 3`: Minimalist Monochrome Studio Mirror-Selfie `ABA` 6-Persona Matrix distilled from 9 viral clips + exclusive text-free `1080×1920` empty studio plate `@Image3`)**—it enforces **4 field-tested anti-glitch guardrails** (zero 360° back-spin head-twist, dual-hand prop anchoring, single-side right-border off-camera arms, and wide-hanger shoulder support).
+
+---
+
+## 🪞 `v1.3` 重磅新增：模版 3 极简买手客厅对镜自拍 `ABA` 矩阵 + 专属无字背景底座
+
+![Template 3 Mirror Matrix & Exclusive Studio Plate](./assets/template3_mirror_matrix_storyboards.jpg)
+
+> 🖼️ **下载专属无字 `1080×1920` 极简买手客厅空镜背景底座（可作为 `@图3` / `@Image3` 锁死品牌空间，0 文字乱码）**：
+> 👉 [**`resources/studio_mirror_bg_1080x1920.png`**](./resources/studio_mirror_bg_1080x1920.png) ｜ [**查看模版 3 完整双语实战与 6 套人设分镜 (`Case 4`)**](./examples/case4_template3_mirror_selfie_matrix.md)
 
 ---
 
@@ -108,7 +117,7 @@ bash ./install.sh
 | **4. 指定下装款式或自定义秒数**<br>*Custom Styling or Custom Duration* | `视频.mp4` + `上装(@图1)` + `模特(@图2)` | `/video-reverse-replicate 换成我的产品和模特，配纯白降落伞工装阔腿裤，做成 15 秒` | `/video-reverse-replicate Swap in my product and model, pair with white parachute cargo pants, make it 15s` |
 | **5. 纯拆解原片（不换产品）**<br>*Pure Viral Video Breakdown* | `视频.mp4` | `/video-reverse-replicate 反推这条视频的提示词` | `/video-reverse-replicate Reverse-engineer the prompt for this video` |
 | **6. 现成提示词/脚本改款 (`v1.1` 新增)**<br>*Adapt Existing AI Video Prompt* | `产品图(@图1)` + `模特图(@图2)`（无需原视频） | `[粘贴别人的提示词] 把这个提示词换成我的产品和模特` | `[Paste existing prompt] Adapt this prompt to my uploaded product and model` |
-| **7. 免视频直调内置模版 (`v1.2` 新增)**<br>*Zero-Video Built-in Viral Presets* | 仅传 `产品图(@图1)` + `模特图(@图2)`（连视频和提示词都不用传） | `/video-reverse-replicate 用模版1`（居家拆细节+360°转圈）或 `用模版2`（女装店打包+出街走秀） | `/video-reverse-replicate Use Template 1` (Home Detail + 360 Spin) or `Use Template 2` (Boutique + Street Walk) |
+| **7. 免视频直调内置模版 (`v1.3` 升级)**<br>*Zero-Video Built-in Viral Presets* | 仅传 `产品图(@图1)` + `模特图(@图2)`（可选加 [`@图3` 专属无字客厅背景](./resources/studio_mirror_bg_1080x1920.png)） | `/video-reverse-replicate 用模版1`（居家拆细节）或 `用模版2`（女装店出街）或 **`用模版3`**（对镜自拍 `ABA` 零翻车矩阵，支持 `3A~3F` 6 种人设） | `/video-reverse-replicate Use Template 1` / `Use Template 2` / **`Use Template 3`** (Mirror-Selfie `ABA` 6-Persona Matrix) |
 | **8. 把新片沉淀进模版库 (`v1.2` 新增)**<br>*Save New Viral Video as Preset* | （在任意一次反推完成后发送） | `把这个新玩法存成模版3` | `Save this choreography as Template 3` |
 | **9. 批量反推 `./refs/` 目录**<br>*Batch Folder Reverse (`tasks.md`)* | 将多条视频放入工作区 `./refs/` | `/video-reverse-replicate 批量反推 ./refs/ 下的视频并生成 tasks.md` | `/video-reverse-replicate Batch reverse all videos in ./refs/ and generate tasks.md` |
 
@@ -172,13 +181,16 @@ video-reverse-replicate/
 │   ├── case2_pink_jersey_34.jpg              # 实测产品图 2：Y2K 甜酷 34 号七分袖套头球衣
 │   ├── model_hijab.jpg                       # 实测模特图：雾霾蓝雪纺头巾微笑女模特
 │   └── prompt_rules_reference.jpg            # 反推爆款提示词方法论原卡
-└── examples/
-    ├── demo_video/
-    │   └── reference_video.mp4               # 完整高清参考原视频 (Full 20.30s Reference MP4)
-    ├── case0_pure_reverse_breakdown.md       # 实战案例 0：原片 12 镜双语帧级拆解表
-    ├── case1_plaid_shirt_16s.md              # 实战案例 1：纽扣法兰绒衬衫 + 头巾模特 (双语 16s 单框提示词)
-    ├── case2_y2k_pink_jersey_16s.md          # 实战案例 2：Y2K 套头球衣 + 买手潮流牛仔配装 (双语 16s 单框提示词)
-    └── case3_boutique_mocha_trousers.md      # 实战案例 3 (v1.1)：现成上衣提示词跨类改高腰双褶西装阔腿裤 (双语单框提示词)
+├── resources/
+│   └── studio_mirror_bg_1080x1920.png        # v1.3 专属无字极简黑白买手客厅 1080P 空镜背景底座 (@图3)
+├── examples/
+│   ├── demo_video/
+│   │   └── reference_video.mp4               # 完整高清参考原视频 (Full 20.30s Reference MP4)
+│   ├── case0_pure_reverse_breakdown.md       # 实战案例 0：原片 12 镜双语帧级拆解表
+│   ├── case1_plaid_shirt_16s.md              # 实战案例 1：纽扣法兰绒衬衫 + 头巾模特 (双语 16s 单框提示词)
+│   ├── case2_y2k_pink_jersey_16s.md          # 实战案例 2 (v1.3 加固)：Y2K 套头球衣零穿帮配装提示词
+│   ├── case3_boutique_mocha_trousers.md      # 实战案例 3：现成上衣提示词跨类改高腰双褶西装阔腿裤
+│   └── case4_template3_mirror_selfie_matrix.md # 实战案例 4 (v1.3)：模版3 对镜自拍 ABA 矩阵 + 专属无字背景 (@图3)
 ```
 
 ---
