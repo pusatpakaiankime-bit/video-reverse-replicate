@@ -1,32 +1,37 @@
-# Cross-Category Physical Structure, Anti-Glitch Safety Guardrails & 3-Point Color Echo Manual (`v1.3`)
+# Cross-Category Physical Calibration, Anti-Glitch Guardrails, 1:1 Zero-Drift & Elastic Duration Manual (`v1.4`)
 
-When adapting any reference video, existing prompt, or built-in preset to user-uploaded assets (`@Image1`, `@Image2`, and optional `@Image3` studio background plate), **enforce the four field-tested anti-glitch guardrails below above all else**.
+When replacing products/models across reference videos, existing prompts, or the 5 built-in templates (`@Image1` product, `@Image2` model, optional `@Image3` clean background plate), strictly enforce the rules below.
 
 ---
 
-## 1. Four Field-Tested AI Video Anti-Glitch Guardrails (`v1.3` Highest Priority)
+## 1. Four Field-Tested AI Video Anti-Glitch Guardrails (Highest Priority)
 
-| Real-World AI Glitch | Faulty Prompt Wording That Causes It | `v1.3` Root-Cause Fix | Mandatory Blocked Terms in Negative Clause |
+| Real-World AI Glitch | Broken Prompt Phrasing | `v1.4` Hardened Physical Phrasing | Mandatory `禁止出现：` / Negative Bans |
 | :--- | :--- | :--- | :--- |
-| **① Phantom Dual-Side Arms** (one arm enters from left border, one from right border like two people) | `Left hand holds top (on left), right hand holds pants (on right)` | **`One single person standing outside the right frame edge extends both forearms parallel from the right border leftward into frame (zero arms enter from the left frame edge)`** | `arm entering from left frame edge, arms from both sides, two people holding clothes` |
-| **② Soft Top Collapsing into Child-Sized Strip & Swallowing Chest Print** | `Single hand pinches back collar of soft pullover jersey/tee` | **Mount soft knitwear / graphic tees on a minimalist wide-shoulder hanger** (right hand hooks hanger from right edge to preserve full adult shoulder width & flat chest graphics) | `collapsed narrow garment, child-sized shrunken shirt, warped folded chest text` |
-| **③ 180° "Owl Head-Twist" (head faces away, but front chest print & front fly paste onto the back!)** | Only 1 front product photo uploaded, yet prompt asks for `360-degree spin showing full back` | **Ban all 180°/360° back views whenever no back-view product photo is provided!** Replace with **`front stance ⇄ 30°–45° half-side angled step & weight shift`** | `180-degree back view, 360 spin showing back, front chest print on back, inverted torso` |
-| **④ Reversed Thumbs & Claw Fingers on Empty Swinging Hands** | `Arms hang freely swinging during spin` or full-body `open and close ten fingers` | **Enforce ALESHA Dual-Hand Physical Anchoring**: lock hands to **phone, bag handle/strap, cloud clutch, slant trouser pocket, or belt-loop/collar touch** | `empty swinging deformed hands, reversed thumbs, claw fingers, fused missing fingers` |
+| **① Phantom Dual-Person Arms** (one arm enters from left border, one from right) | `Left hand holds top on left, right hand holds pants on right` | **`One single person standing off-camera outside the RIGHT frame edge extends both forearms parallel from right to left (zero arms ever enter from the left edge)`** | `arm entering from left edge, hands from both sides, two people holding clothes` |
+| **② Soft Top Shrinks to Child Size** (chest print swallowed by folds) | `Single hand pinches soft knit/jersey back collar in mid-air` | **Mount soft tees/knits/jerseys on a minimalist wide-shoulder hanger keeping full adult shoulder width**, or hold both outer shoulder seams horizontally taut | `garment collapsing into narrow strip, child-sized proportions, warped chest print` |
+| **③ 180° "Owl Head-Twist"** (chest print / front drawstring pasted onto back) | Only 1 front product image uploaded, yet prompt asks for `360-degree spin showing back` | **Ban 360° spins & 180° full-back views whenever no back product photo is provided!** Replace with **`Front ⇄ 30°–45° half-turn angled step`** or **`75°–85° side profile while glancing back over shoulder at lens`** | `180-degree full back view, 360-degree spin, front print on back, inverted torso` |
+| **④ Empty Swinging Claw Hands** (reversed thumbs, fused fingers) | `Arms hang loosely swinging at sides` / `open and close all ten fingers in wide shot` | **Enforce Dual-Hand Physical Anchoring**: fold arms across chest, shield neckline & tap lens edge, rest hands on hips, carry/swing structured or woven bag, hold phone, grip wide strap, or slip hand into slant pocket | `empty swinging hands, reversed thumbs, claw hands, extra or fused fingers` |
 
 ---
 
-## 2. Garment Fastener, Top↔Bottom Framing & Model Trait Calibration
+## 2. Three 1:1 Zero-Drift Fidelity Rules (`v1.4` NEW)
 
-- **Hero Top Template → Hero Bottoms (Trousers/Skirt)**: Upgrade waist-up `Medium Shots` to `slight low-angle Full Shots (head-to-shoes)`, tuck top 100% into waistband to expose waist button/belt loops/double pleats, and highlight knee-driven fluid fabric waves.
-- **Zipper ↔ Buttons ↔ Pullover**: Recalibrate hand actions and Foley audio to match actual fasteners (unbuttoning resin buttons vs. stretching ribbed crew collar to test rebound).
-- **Sunglasses Removal for Full-Face Models**: When `@Image2` shows clear eyes and a warm smile without sunglasses, remove dark sunglasses and replace "pushing sunglasses frame" with **lightly smoothing the cheek-side hijab drape or collarbone hair & earring**.
+1. **1:1 Expression & Editorial Aura Alignment**:
+   - Even if `@Image2` is a smiling headshot, if the reference video's viral appeal comes from **cool, relaxed editorial supermodel poise** (leaning forward with faint closed-lip poise → chin lifted `15°` cool downward gaze → crossed-legs candid downward glance at pavement → poised runway walk), explicitly lock `@Image2`'s facial identity while directing cool editorial micro-expressions—never flatten every shot into a repetitive wide toothy grin.
+2. **1:1 Garment Hem Integrity & Lower-Body Motion Physics**:
+   - When a reference video relies on **an untucked top + a fluid asymmetric chiffon skirt rippling in the wind**, never over-complicate with invented half-tucks, belts, bag scarves, or stiff trousers that hide `@Image1`'s true hem and kill dynamic motion. For hijabi models (`@Image2`), calibrate mini skirts seamlessly into **fluid ankle-length chiffon/pleated maxi skirts + ankle boots (zero bare leg skin)** while preserving 100% of the wind-blown skirt motion.
+   - Filter `@Image1` collage noise: if `@Image1` is a **front+back side-by-side dual-view collage** or shows a headless crop-top model with an old crossbody bag, explicitly specify **`single woman in frame throughout, modest top fully covering waist with zero bare midriff`** and ban `twins, two people, bare midriff, old brown bag` in negatives.
+3. **1:1 Signature Action Jump-Cut Preservation**:
+   - Preserve rhythmic **Action Jump-Cuts** (e.g., Shot A `left hand swings woven hobo bag 45° outward mid-air` → Shot B **`hard jump-cut: bag is already perched on left shoulder as both hands smooth the strap downward`**) as two distinct hard-cut timestamps rather than smoothing them into one slow continuous lift.
 
 ---
 
-## 3. Fashion Buyer "3-Point Color Echo" Styling Formula (Distilled from 9 ALESHA Hits)
+## 3. Structural Adaptation & 3-Point Color Echo Styling
 
-Lock **`① Hijab / Earring Color + ② Phone Case Color (Mirror Mode) + ③ Bag / Footwear Color`** to echo the hero garment's primary hue or tiny embroidery accent (strictly **≤ 3 colors total**):
-- **White shirt with tiny pink embroidery / Pastel pink top** → Pink hijab + pink phone case + pink quilted tote (or ice-blue soft tote with pink plush charm matching light-wash denim + pink ballet flats).
-- **French ribbon-bow blouse** → Tucked into deep espresso belted double-pleated wide-leg trousers + cream gathered cloud clutch cradled under right forearm.
-- **Y2K Blockcore jersey / graphic tee** → High-waisted vintage light-wash puddle jeans + silver metallic crescent bag (or grommet moto shoulder bag) + chunky white-navy skate sneakers.
-- **Clean Fit plaid flannel shirt** → Cool grey-blue wide-leg curved jeans + structured matte black tote on left forearm + glossy black lug-sole loafers.
+- **Fasteners & Cuffs**: Zipper ↔ unbuttoning resin buttons one by one ↔ gentle horizontal stretch of pullover rib crew-neck; elastic cuff ↔ smoothing flat buttoned cuff (3/4 sleeves auto-layer a cream fine-rib long-sleeve base top for hijabi models).
+- **Top-to-Bottoms Reframing**: Adapting a waist-up top prompt to sell wide-leg trousers upgrades shots to **low-angle full-body framing (head to shoes)** with top neatly tucked in to expose 100% of the waistband, pleats, and slant pockets.
+- **3-Point Color Echo (`≤ 3` Main Colors)**: Match **`① Hijab/Earring color + ② Phone-case color (mirror mode) + ③ Bag/Shoe accent`** to the hero garment's dominant or embroidery color.
+- **Multi-Platform Reference Tag Formatting**:
+  - **Dreamina Seedance 2.5**: Use `@图1` / `@图2` / `@图3` (`@Image1`–`@Image3`).
+  - **ReelSmart (`HappyWan` / `Seedance 2.5`)**: Upload sequentially into `全能参考` and insert native interactive **`@图片1`**, **`@图片2`**, **`@图片3`** mention pills via the `@` popup selector inside the prompt editor.
