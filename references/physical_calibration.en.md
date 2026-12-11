@@ -27,10 +27,12 @@ When replacing products/models across reference videos, existing prompts, or the
 
 ---
 
-## 3. Structural Adaptation & 3-Point Color Echo Styling
+## 3. Bidirectional Fashion-Buyer Styling Matrix ("Upload Top → Pair Chic Bottoms; Upload Bottoms → Pair Chic Waist-Exposing Top")
 
+- **Bidirectional Fashion Styling Law (Zero Plain Filler Pieces)**:
+  1. **User Uploads Hero TOP (`@Image1`)** → Automatically pair **trend-forward BOTTOMS + designer-silhouette BAG + chic FOOTWEAR** with intentional texture & silhouette contrast (e.g., brushed plaid flannel × fluid ankle-length chiffon skirt or tailored pleated wide-leg trousers + dark-brown woven leather hobo bag + square-toe chunky loafers/pointed ankle boots; Y2K jersey × vintage light-wash baggy puddle jeans + silver crescent shoulder bag + retro chunky sneakers).
+  2. **User Uploads Hero BOTTOMS (`@Image1`: wide-leg pants, tailored trousers, jeans, midi/maxi skirts)** → Automatically pair a **chic WAIST-EXPOSING TOP + BAG + FOOTWEAR** that **100% showcases the hero bottoms' high waistband, pleats, center seams, and slant pockets** (e.g., fitted fine-rib crew-neck knit top or structured shirt neatly tucked into the high waist with zero bare midriff skin for hijabi models—**strictly forbidding loose long tops that cover the hero waistband**—while upgrading camera framing to low-angle full-body head-to-shoe shots for 3:7 supermodel leg proportions!).
 - **Fasteners & Cuffs**: Zipper ↔ unbuttoning resin buttons one by one ↔ gentle horizontal stretch of pullover rib crew-neck; elastic cuff ↔ smoothing flat buttoned cuff (3/4 sleeves auto-layer a cream fine-rib long-sleeve base top for hijabi models).
-- **Top-to-Bottoms Reframing**: Adapting a waist-up top prompt to sell wide-leg trousers upgrades shots to **low-angle full-body framing (head to shoes)** with top neatly tucked in to expose 100% of the waistband, pleats, and slant pockets.
 - **3-Point Color Echo (`≤ 3` Main Colors)**: Match **`① Hijab/Earring color + ② Phone-case color (mirror mode) + ③ Bag/Shoe accent`** to the hero garment's dominant or embroidery color.
 - **Multi-Platform Reference Tag Formatting**:
   - **Dreamina Seedance 2.5**: Use `@图1` / `@图2` / `@图3` (`@Image1`–`@Image3`).
