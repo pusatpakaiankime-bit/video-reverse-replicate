@@ -1,6 +1,15 @@
-# Cross-Category Physical Calibration, Anti-Glitch Guardrails, 1:1 Zero-Drift & Multi-Model Syntax Manual (`v1.5`)
+# Cross-Category Physical Calibration, Zero-Mutation Fidelity, Anti-Glitch Guardrails & Multi-Model Syntax Manual (`v1.6`)
 
-When replacing products/models across reference videos, existing prompts, or the 5 built-in templates (`@Image1` product, `@Image2` model, optional `@Image3` clean background plate), strictly enforce the rules below.
+When replacing products/models across reference videos, existing prompts, or the **8 built-in templates** (`@Image1` product, `@Image2` model, optional `@Image3` clean background plate), strictly enforce the **#0 Supreme Zero-Mutation Fidelity Law** and rules below.
+
+---
+
+## 0. Supreme Law #0: 100% Pixel-Level Fidelity to Uploaded Product & Model Images (Zero Silent Redesign!)
+
+1. **Zero Garment Mutation**: Every structural detail of the user's hero SKU (waistband construction, closure/placket, pocket presence & count, button color/material, real leg/hem silhouette such as curved barrel-leg vs. straight tailored trousers, shoe sole color) must be replicated 100% faithfully without unauthorized redesign.
+   - **Field-Tested Failure Fix (Dreamina Seedance 2.5 Elastic Barrel Pants → Suit Trousers Mutation)**: Whenever the product is **multi-stitch elastic-waist curved barrel pants (Cotton-Bamboo Curved Barrel Pants)**, **NEVER write `smooth high waist`, `tailored pressed crease`, or `straight trousers`**—those words trigger Seedance 2.5 to hallucinate a flat waistband with a center button, zipper fly, belt loops, and suit pleats! Always write **`full-circumference multi-stitch gathered elastic high waistband (continuous elastic gathers across the front center with strictly zero button, zero zipper fly, and zero belt loops), curved barrel-leg silhouette softly widening at thigh/knee and gently tapering at ankle, with a vertical front panel-stitch seam (not an ironed suit crease)`**, keep hands anchored inside **side slant pockets** (leaving front waistband unobstructed), and ban `front fly button, center waist button, zipper fly flap, belt loops, flat tailored waistband, suit pleats` in negatives.
+2. **Zero Bag Carry-Style Mutation**: If a 4-view turnaround sheet (`@Image1`) explicitly depicts a specific bag carry style (e.g., long-strap shoulder bag hanging vertically on the right shoulder), retain that exact carry style across every shot (resting fingers on strap/edge)—never rewrite it into a short-handle tote held in the left hand!
+3. **Seamless Collar Continuation for Separate Headshots**: When a separate model portrait (`@Image2`) already displays a clear collar and necklace at the bottom edge (e.g., blush pointed-collar shirt + fine gold chain) and the hero SKU is bottoms, extend that exact top neatly tucked into the high waist so the headshot and full-body video merge seamlessly with zero discontinuity.
 
 ---
 

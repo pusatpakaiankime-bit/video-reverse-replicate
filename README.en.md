@@ -1,4 +1,4 @@
-# 🎬 `video-reverse-replicate` (`v1.5.0`) — Frame-Accurate Viral Video Reverse & Zero-Glitch Replication Skill
+# 🎬 `video-reverse-replicate` (`v1.6.0`) — Frame-Accurate Viral Video Reverse & Zero-Glitch Replication Skill
 
 <p align="center">
   <a href="./README.zh-CN.md">简体中文</a> ｜ <b>English</b> ｜ <a href="./README.md">Bilingual Home (中英双语)</a> ｜ <a href="./docs/tutorial.en.md">📖 Illustrated Tutorial</a>
@@ -6,11 +6,21 @@
 
 ![Visual Showcase Banner](./assets/visual_showcase_comparison.jpg)
 
-**`video-reverse-replicate` (`v1.5.0`)** is a global AI skill for **Google Antigravity**, engineered for **Seedance 2.5 (Dreamina)**, **ReelSmart (`HappyWan` / `Seedance 2.5`)**, and **Google Flow / `Google Omni 1.2 Flash`** native 15-second single-pass generation.
+**`video-reverse-replicate` (`v1.6.0`)** is a global AI skill for **Google Antigravity**, engineered for **Seedance 2.5 (Dreamina)**, **ReelSmart (`HappyWan` / `Seedance 2.5`)**, and **Google Flow / `Google Omni 1.2 Flash`** native 15-second single-pass generation.
 
 ---
 
-## 🏠 New in `v1.5`: `Template 6` (`15s` Zero-Cut One-Take Home Try-On), Dual-Input Routing & Flow / `Omni 1.2 Flash` Support
+## 📸 New in `v1.6`: 8 Flagship Presets (`Template 7` Dual-POV Studio & `Template 8` Hands-Free Tripod Room) + `#0` Zero-Mutation Law
+
+![Templates 7 & 8 0.1s Storyboard Grids](./assets/templates_7_8_dual_angle_and_tripod_storyboards.jpg)
+
+- **`Template 7` (`模版7` / `双机位俯拍对镜` — `v1.6` NEW)**: Mid-Century Walnut Studio alternating between **`45°` High-Angle Photo-Booth POV ⇄ Eye-Level Full-Length Mirror Selfie** (`15s` / 10 crisp hard cuts, featuring playful back-kick shoe reveal, `3.7s` full-length mirror hero hold, vintage compact camera selfie & wink/air-kiss finale) with Dual-Input Auto-Routing! ([Case 7](./examples/case7_templates_7_and_8_dual_angle_and_tripod.md))
+- **`Template 8` (`模版8` / `三脚架冷飒客厅` — `v1.6` NEW)**: Minimalist Monochrome Arched-Lamp Living Room **Hands-Free Locked-Tripod Editorial Walk & Walk-Up Lens-Cover Finale** (`15s` / 7 cuts, zero handheld phone—both hands free for pockets/collar/strap anchoring, strips 3-panel collage & captions into clean full-screen fabric close-up)! ([Case 7](./examples/case7_templates_7_and_8_dual_angle_and_tripod.md))
+- **#0 Supreme Zero-Mutation Fidelity Law**: Strictly enforces 100% fidelity to uploaded SKUs & model photos—banning suit-trouser words (`smooth high waist / pressed crease / straight`) on elastic curved barrel pants to prevent hallucinated front fly buttons, preserving exact bag carry methods, and extending existing portrait collars seamlessly.
+
+---
+
+## 🏠 Flagship `Template 6` (`15s` Zero-Cut One-Take Home Try-On), Dual-Input Routing & Flow / `Omni 1.2 Flash` Support
 
 ![Template 6 0.1s One-Take Storyboards](./assets/template6_onetake_01s_storyboard.jpg)
 
@@ -44,7 +54,7 @@
 ```powershell
 # Windows PowerShell (Fresh Install)
 git clone https://github.com/pusatpakaiankime-bit/video-reverse-replicate.git "$HOME\.gemini\config\skills\video-reverse-replicate"
-# Upgrade existing install to v1.4.0
+# Upgrade existing install to v1.6.0
 git -C "$HOME\.gemini\config\skills\video-reverse-replicate" pull
 ```
 

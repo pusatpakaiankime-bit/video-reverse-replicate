@@ -1,4 +1,4 @@
-# 🎬 `video-reverse-replicate` (`v1.5.0`)
+# 🎬 `video-reverse-replicate` (`v1.6.0`)
 ### 爆款视频帧级反推与任意产品/模特零翻车复刻 Skill ｜ Frame-Accurate Viral Video Reverse & Zero-Glitch Product/Model Replication Skill
 
 <p align="center">
@@ -9,25 +9,34 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v1.5.0-FF6D00?style=flat-square" alt="v1.5.0" />
+  <img src="https://img.shields.io/badge/Version-v1.6.0-FF6D00?style=flat-square" alt="v1.6.0" />
   <img src="https://img.shields.io/badge/Antigravity-Global_Skill-4285F4?style=flat-square" alt="Antigravity Skill" />
   <img src="https://img.shields.io/badge/Models-Seedance_2.5_%7C_HappyWan_%7C_Flow_Omni_1.2_Flash-FF4B4B?style=flat-square" alt="Seedance 2.5, HappyWan & Flow Omni 1.2 Flash" />
   <img src="https://img.shields.io/badge/Precision-0.03s_~_0.10s_FFmpeg_Grid-00C853?style=flat-square" alt="0.03s Frame Accuracy" />
-  <img src="https://img.shields.io/badge/Presets-6_Viral_Templates_+_3_1080P_Plates-7C4DFF?style=flat-square" alt="6 Presets" />
+  <img src="https://img.shields.io/badge/Presets-8_Viral_Templates_+_3_1080P_Plates-7C4DFF?style=flat-square" alt="8 Presets" />
 </p>
 
 ![Visual Showcase Comparison](./assets/visual_showcase_comparison.jpg)
 
 ---
 
-## 🌟 项目简介 / Overview (`v1.5` — 6 Flagship Presets, Dual-Input One-Take & Google Flow / `Omni 1.2 Flash` Edition)
+## 🌟 项目简介 / Overview (`v1.6.0` — 8 Flagship Presets, `#0` Zero-Mutation Fidelity & Multi-Platform Edition)
 
-- **🇨🇳 中文**：`video-reverse-replicate` (`v1.5`) 是面向 **Google Antigravity** 的全局视频反推与零翻车电商穿搭复刻技能，深度适配 **即梦 Seedance 2.5**、**ReelSmart (`HappyWan` / `Seedance 2.5`)** 以及 **Google Flow / `Google Omni 1.2 Flash`** 单次 15 秒纯正向直出。支持**三输入源**：① 参考视频 `0.03s~0.10s` 百格逐帧拉片、② 现成提示词跨类诊断改写、③ **免视频直调 6 大内置爆款模版库（含多镜快切与 `15s` `0 切镜` 一镜到底两大流派 + 3 张专属 `1080×1920` 空镜底座）**。`v1.5` 新增 **`模版6`（温馨居家 `15s` 一镜到底俏皮退步试穿，支持「分开传产品+模特图」与「已穿好四视图定妆卡单图」双输入自动适配）**、**双向时尚买手成套配装铁律**与 **Flow / `Omni 1.2 Flash` 单次 15s 纯正向防污染语法**。
-- **🇬🇧 English**: `video-reverse-replicate` (`v1.5`) is a global **Google Antigravity** skill engineered for **Seedance 2.5 (Dreamina)**, **ReelSmart (`HappyWan` / `Seedance 2.5`)**, and **Google Flow / `Google Omni 1.2 Flash`** native 15-second single-pass generation. Supporting **triple input modes** and **6 zero-video built-in viral presets** (spanning multi-cut beat templates and **`Template 6`: `15s` Zero-Cut One-Take Home Try-On** with automatic routing between **separate SKU+Model images** and **pre-dressed 4-view turnaround sheets**), it enforces **Bidirectional Fashion-Buyer Styling**, **4 Anti-Glitch Guardrails**, and a **`6s–30s+` Modular Elastic Duration Engine**.
+- **🇨🇳 中文**：`video-reverse-replicate` (`v1.6.0`) 是面向 **Google Antigravity** 的全局视频反推与零翻车电商穿搭复刻技能，深度适配 **即梦 Seedance 2.5**、**ReelSmart (`HappyWan` / `Seedance 2.5`)** 以及 **Google Flow / `Google Omni 1.2 Flash`** 单次 15 秒纯正向直出。支持**三输入源**：① 参考视频 `0.03s~0.10s` 百格逐帧拉片、② 现成提示词跨类诊断改写、③ **免视频直调 8 大内置爆款模版库（`模版1` ~ `模版8` + 3 张专属 `1080×1920` 空镜底座）**。`v1.6.0` 新增 **`模版7`（中古胡桃木工作室 `45°` 高机位俯拍大头贴 ⇄ 平视全身落地镜双机位交替卡点）**、**`模版8`（极简黑白钓鱼灯客厅无人手持三脚架走位 + 迎面走近遮满镜头收尾）**，并固化真机实测的 **`#0` 最高零改款铁律**（彻底根治松紧橡筋弯刀裤变异为西装门襟纽扣裤、包包背法错改等隐性走样）。
+- **🇬🇧 English**: `video-reverse-replicate` (`v1.6.0`) is a global **Google Antigravity** skill engineered for **Seedance 2.5 (Dreamina)**, **ReelSmart (`HappyWan` / `Seedance 2.5`)**, and **Google Flow / `Google Omni 1.2 Flash`** native 15-second single-pass generation. Featuring **8 zero-video built-in viral presets** (`Template 1`–`Template 8` + 3 clean `1080×1920` plates), **`v1.6.0`** adds **`Template 7` (Mid-Century Walnut Studio `45°` High-Angle ⇄ Full-Length Mirror Dual-Camera Cuts)**, **`Template 8` (Minimalist Arched-Lamp Living Room Hands-Free Tripod Walk & Walk-Up Lens-Cover Finale)**, and the field-tested **#0 Supreme Zero-Mutation Fidelity Law** (preventing elastic barrel pants from mutating into button-fly suit trousers or altering exact bag carry styles).
 
 ---
 
-## 🏠 `v1.5` 重磅新增：`模版6`（居家 `15 秒` `0 切镜` 一镜到底俏皮试穿）+ 双输入自适应 & Flow / `Omni 1.2 Flash` 15s 直出
+## 📸 `v1.6` 重磅新增：`模版7`（中古胡桃木双机位俯拍对镜）& `模版8`（极简黑白三脚架冷飒客厅）+ `#0` 零改款铁律
+
+![Templates 7 & 8 0.1s Storyboard Grids](./assets/templates_7_8_dual_angle_and_tripod_storyboards.jpg)
+
+> 📄 **查看 `模版7` & `模版8` 完整实战（含四视图单图、分开传图、即梦 `4705` 松紧弯刀裤排坑复盘 & `Flow / Omni 1.2 Flash` 英文直出版）(`Case 7`)**：
+> 👉 [**`examples/case7_templates_7_and_8_dual_angle_and_tripod.md`**](./examples/case7_templates_7_and_8_dual_angle_and_tripod.md)
+
+---
+
+## 🏠 `v1.5` 王牌：`模版6`（居家 `15 秒` `0 切镜` 一镜到底俏皮试穿）+ 双输入自适应 & Flow / `Omni 1.2 Flash` 15s 直出
 
 ![Template 6 0.1s One-Take Storyboards](./assets/template6_onetake_01s_storyboard.jpg)
 
@@ -61,7 +70,7 @@
 
 ---
 
-## 🎥 内置原视频与 6 套双语实战案例 / Included Reference Video & 6 Worked Cases
+## 🎥 内置原视频与 7 套双语实战案例 / Included Reference Video & 7 Worked Cases
 
 > 🎬 **仓库内置完整参考原视频 / Full Reference Video (`.mp4`)**: [**`examples/demo_video/reference_video.mp4`**](./examples/demo_video/reference_video.mp4) (`9:16`, `30 fps`, `20.30s`)
 
@@ -73,6 +82,7 @@
 - 📄 [**Case 4 (`模版3`)：极简买手客厅全身镜对镜自拍 `ABA` 6 人设矩阵实战**](./examples/case4_template3_mirror_selfie_matrix.md)
 - 📄 [**Case 5 (`模版4` & `模版5`)：欧式街景同轴跳切 & 落日梧桐金色逆光双语实战（含 ReelSmart `HappyWan` 出片实录）**](./examples/case5_outdoor_street_templates_4_and_5.md)
 - 📄 [**Case 6 (`模版6` · `v1.5`)：居家 `15s` 一镜到底 `0 切镜` 俏皮试穿 + 四视图单图/分开传图自适应 + `Flow / Omni 1.2 Flash` 15s 直出**](./examples/case6_template6_onetake_and_omniflash.md)
+- 📄 [**Case 7 (`模版7` & `模版8` · `v1.6`)：中古胡桃木双机位俯拍对镜 & 极简黑白三脚架冷飒客厅（含 `#0` 松紧弯刀裤零改款排坑实录）**](./examples/case7_templates_7_and_8_dual_angle_and_tripod.md)
 
 ---
 
@@ -83,7 +93,7 @@
 - **macOS (Homebrew)**: `brew install ffmpeg`
 - **Ubuntu / Debian**: `sudo apt update && sudo apt install -y ffmpeg`
 
-### 2. 全新安装或升级至 `v1.4.0` / Install or Update to `v1.4.0`
+### 2. 全新安装或升级至 `v1.6.0` / Install or Update to `v1.6.0`
 - **Windows (PowerShell)**:
   ```powershell
   # 全新安装 / Fresh install:
@@ -100,7 +110,7 @@
 
 ---
 
-## ⌨️ 6 大内置模版与常用指令大全（双语）/ 6 Built-in Presets & Command Cheat Sheet
+## ⌨️ 8 大内置模版与常用指令大全（双语）/ 8 Built-in Presets & Command Cheat Sheet
 
 | 模式或模版口令 / Trigger | 上传素材顺序 / Attachments | 适用场景与核心卖点 / Highlights |
 | :--- | :--- | :--- |
@@ -109,8 +119,10 @@
 | **`用模版3`** / `Use Template 3` | `产品(@图1)` + `模特(@图2)` + [`客厅空镜(@图3)`](./resources/studio_mirror_bg_1080x1920.png) | **极简黑白买手客厅全身镜对镜自拍 `ABA`（`10s–16s`）**：`3A~3F` 6 人设自动匹配，三点锁色 |
 | **`用模版4`** / `Use Template 4` | `产品(@图1)` + `模特(@图2)` + [`欧式街景(@图3)`](./resources/european_street_bg_1080x1920.png) | **欧式古典街景三脚架同轴跳切拎包走秀（`10s` 原生 / `8s–25s+`）**：高冷松弛气场 + 扬包跳帧上肩 |
 | **`用模版5`** / `Use Template 5` | `产品(@图1)` + `模特(@图2)` + [`落日梧桐(@图3)`](./resources/sunset_sycamore_street_bg_1080x1920.png) | **落日梧桐老街金色逆光俯身按屏退步卡点（`9s` 原生 / `6s–30s+` 弹性）**：真人按屏退步开场 + 橙金发丝逆光 |
-| **`用模版6`** / `Use Template 6` *(`v1.5`)* | `产品(@图1)+模特(@图2)` **或** `已穿好四视图单图(@图1)` | **温馨居家 `15s` `0 切镜` 一镜到底俏皮退步试穿**：退步→展版型→俏皮捧脸后勾腿→转身→叉腰摆胯→走近挡镜；双输入自动适配 |
-| **`给 Flow / OmniFlash 1.2 用`** *(`v1.5`)* | 配合任意模版或反推结果发送 | 自动切换为 Google 系**单次 `15 秒` 纯正向无负面词污染双语语法**（移除 `@图1` 专有符与粉红大象负面串） |
+| **`用模版6`** / `Use Template 6` | `产品(@图1)+模特(@图2)` **或** `已穿好四视图单图(@图1)` | **温馨居家 `15s` `0 切镜` 一镜到底俏皮退步试穿**：退步→展版型→俏皮捧脸后勾腿→转身→叉腰摆胯→走近挡镜；双输入自动适配 |
+| **`用模版7`** / `Use Template 7` *(`v1.6`)* | `产品(@图1)+模特(@图2)` **或** `已穿好四视图单图(@图1)` | **中古胡桃木工作室 `45°` 俯拍大头贴 ⇄ 平视全身落地镜（`15s` 10 镜）**：托腮/转身/后勾腿露鞋/3.7s全身镜主力秀裤型/举复古卡片相机合拍/Wink飞吻 |
+| **`用模版8`** / `Use Template 8` *(`v1.6`)* | `产品(@图1)+模特(@图2)` **或** `已穿好四视图单图(@图1)` | **极简黑白钓鱼灯客厅无人手持三脚架大片（`15s` 7 镜）**：解放双手插斜插袋+波斯地毯 `80°` 侧身回眸+全屏半身面料特写+结尾迎面走近遮满镜头 |
+| **`给 Flow / OmniFlash 1.2 用`** | 配合任意模版或反推结果发送 | 自动切换为 Google 系**单次 `15 秒` 纯正向无负面词污染双语语法**（移除 `@图1` 专有符与粉红大象负面串） |
 | **`到 ReelSmart 用 HappyWan 生成`** | 在生成好提示词与空镜后发送 | 自动通过 `ego-browser` 上传素材、插入原生 `@图片1~3` 交互标签并提交 `HappyWan` / `Seedance 2.5` 渲染 |
 
 ---
@@ -119,33 +131,36 @@
 
 ```text
 video-reverse-replicate/
-├── SKILL.md                                        # Antigravity v1.4.0 核心技能主指令文件
-├── README.md / README.zh-CN.md / README.en.md      # 中英双语 / 纯中 / 纯英文档主页
-├── install.ps1 / install.sh                        # Windows / macOS / Linux 一键安装脚本
+├── SKILL.md                                                 # Antigravity v1.6.0 核心技能主指令文件
+├── README.md / README.zh-CN.md / README.en.md               # 中英双语 / 纯中 / 纯英文档主页
+├── install.ps1 / install.sh                                 # Windows / macOS / Linux 一键安装脚本
 ├── scripts/
-│   ├── analyze_video.ps1                           # Windows FFprobe + 硬切检测 + 4fps 分镜表脚本
-│   └── analyze_video.sh                            # macOS / Linux 跨平台拉片脚本
+│   ├── analyze_video.ps1                                    # Windows FFprobe + 硬切检测 + 4fps 分镜表脚本
+│   └── analyze_video.sh                                     # macOS / Linux 跨平台拉片脚本
 ├── references/
-│   ├── physical_calibration.md / .en.md            # 四大防穿帮护栏 + 1:1 零跑偏三原则 + 三点锁色手册
-│   └── preset_templates.md / .en.md                # 5 大内置爆款模版库 + 6s-30s+ 抽屉式弹性时长矩阵
-├── resources/                                      # 3 张 1080×1920 零文字零路人专属空镜背景底座 (@图3)
-│   ├── studio_mirror_bg_1080x1920.png              # 模版3：极简黑白买手客厅空镜
-│   ├── european_street_bg_1080x1920.png            # 模版4：欧式古典砂岩街景空镜 (v1.4 新增)
-│   └── sunset_sycamore_street_bg_1080x1920.png     # 模版5：落日梧桐老街金色逆光空镜 (v1.4 新增)
-├── assets/                                         # 视觉对照海报与 0.1s / 4fps 帧级拉片证据图
-│   ├── templates_4_5_outdoor_street_showcase.jpg   # 模版4 & 模版5 百格分镜与空镜四联对照图 (v1.4 新增)
-│   ├── template3_mirror_matrix_storyboards.jpg     # 模版3 对镜自拍矩阵视觉海报
+│   ├── physical_calibration.md / .en.md                     # #0 零改款红线 + 四大防穿帮护栏 + 双向买手配装 + 多模型语法
+│   └── preset_templates.md / .en.md                         # 8 大内置爆款模版库 + 6s-30s+ 抽屉式弹性时长矩阵
+├── resources/                                               # 3 张 1080×1920 零文字零路人专属空镜背景底座 (@图3)
+│   ├── studio_mirror_bg_1080x1920.png                       # 模版3：极简黑白买手客厅空镜
+│   ├── european_street_bg_1080x1920.png                     # 模版4：欧式古典砂岩街景空镜
+│   └── sunset_sycamore_street_bg_1080x1920.png              # 模版5：落日梧桐老街金色逆光空镜
+├── assets/                                                  # 视觉对照海报与 0.1s / 4fps 帧级拉片证据图
+│   ├── templates_7_8_dual_angle_and_tripod_storyboards.jpg  # 模版7 & 模版8 百格分镜对照海报 (v1.6 新增)
+│   ├── template6_onetake_01s_storyboard.jpg                 # 模版6 一镜到底百格分镜图
+│   ├── templates_4_5_outdoor_street_showcase.jpg            # 模版4 & 模版5 百格分镜与空镜四联对照图
 │   └── ...
 ├── docs/
-│   └── tutorial.zh-CN.md / tutorial.en.md          # 中英双语保姆级图文实操教程
+│   └── tutorial.zh-CN.md / tutorial.en.md                   # 中英双语保姆级图文实操教程
 └── examples/
-    ├── demo_video/reference_video.mp4              # 内置完整高清参考原视频
-    ├── case0_pure_reverse_breakdown.md             # 案例 0：原片 12 镜双语帧级拆解
-    ├── case1_plaid_shirt_16s.md                    # 案例 1：纽扣法兰绒衬衫双语提示词
-    ├── case2_y2k_pink_jersey_16s.md                # 案例 2：Y2K 套头球衣防穿帮提示词
-    ├── case3_boutique_mocha_trousers.md            # 案例 3：上衣模板跨类重构为高腰西装阔腿裤
-    ├── case4_template3_mirror_selfie_matrix.md     # 案例 4：模版3 对镜自拍 ABA 6 人设矩阵
-    └── case5_outdoor_street_templates_4_and_5.md   # 案例 5 (v1.4)：模版4 欧式跳切 & 模版5 落日梧桐逆光双语实战
+    ├── demo_video/reference_video.mp4                       # 内置完整高清参考原视频
+    ├── case0_pure_reverse_breakdown.md                      # 案例 0：原片 12 镜双语帧级拆解
+    ├── case1_plaid_shirt_16s.md                             # 案例 1：纽扣法兰绒衬衫双语提示词
+    ├── case2_y2k_pink_jersey_16s.md                         # 案例 2：Y2K 套头球衣防穿帮提示词
+    ├── case3_boutique_mocha_trousers.md                     # 案例 3：上衣模板跨类重构为高腰西装阔腿裤
+    ├── case4_template3_mirror_selfie_matrix.md              # 案例 4：模版3 对镜自拍 ABA 6 人设矩阵
+    ├── case5_outdoor_street_templates_4_and_5.md            # 案例 5：模版4 欧式跳切 & 模版5 落日梧桐逆光实战
+    ├── case6_template6_onetake_and_omniflash.md             # 案例 6：模版6 居家 15s 一镜到底 & Flow OmniFlash 直出
+    └── case7_templates_7_and_8_dual_angle_and_tripod.md     # 案例 7 (v1.6)：模版7 双机位俯拍对镜 & 模版8 三脚架冷飒客厅
 ```
 
 ---

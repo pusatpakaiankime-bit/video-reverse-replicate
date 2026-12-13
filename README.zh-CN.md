@@ -1,4 +1,4 @@
-# 🎬 `video-reverse-replicate` (`v1.5.0`) — 爆款视频帧级反推与任意产品/模特零翻车复刻 Skill
+# 🎬 `video-reverse-replicate` (`v1.6.0`) — 爆款视频帧级反推与任意产品/模特零翻车复刻 Skill
 
 <p align="center">
   <b>简体中文</b> ｜ <a href="./README.en.md">English</a> ｜ <a href="./README.md">中英双语主页 (Bilingual)</a> ｜ <a href="./docs/tutorial.zh-CN.md">📖 保姆级图文教程</a>
@@ -6,11 +6,21 @@
 
 ![全流程视觉展示](./assets/visual_showcase_comparison.jpg)
 
-**`video-reverse-replicate` (`v1.5.0`)** 是一款专为 **Google Antigravity** 打造的全局 AI 视频拆解与零翻车商品复刻技能，深度适配 **即梦 Seedance 2.5**、**ReelSmart (`HappyWan` / `Seedance 2.5`)** 以及 **Google Flow / `Google Omni 1.2 Flash`** 单次 15 秒纯正向直出。
+**`video-reverse-replicate` (`v1.6.0`)** 是一款专为 **Google Antigravity** 打造的全局 AI 视频拆解与零翻车商品复刻技能，深度适配 **即梦 Seedance 2.5**、**ReelSmart (`HappyWan` / `Seedance 2.5`)** 以及 **Google Flow / `Google Omni 1.2 Flash`** 单次 15 秒纯正向直出。
 
 ---
 
-## 🏠 `v1.5` 全新升级：6 大内置爆款模版（新增 `模版6` 居家 `15s` 一镜到底）+ 双输入自适应 + Flow / `Omni 1.2 Flash` 支持
+## 📸 `v1.6` 全新升级：8 大内置爆款模版（新增 `模版7` 双机位俯拍对镜 & `模版8` 三脚架冷飒客厅）+ `#0` 零改款最高铁律
+
+![模版7与模版8百格逐帧分镜对照](./assets/templates_7_8_dual_angle_and_tripod_storyboards.jpg)
+
+- **`模版7` / `双机位俯拍对镜`（`v1.6` 新增）**：中古胡桃木美学工作室「`45°` 高机位俯拍大头贴视角 ⇄ 平视全身落地镜自拍」双固定机位交替卡点（`15s` / 10 镜，含举复古银黑卡片相机合拍、俏皮后勾腿露鞋、平视全身镜 `3.7s` 主力秀裤型、Wink 飞吻收尾），支持分开传图与四视图单图双输入自适应！（详见 [案例 7](./examples/case7_templates_7_and_8_dual_angle_and_tripod.md)）
+- **`模版8` / `三脚架冷飒客厅`（`v1.6` 新增）**：极简黑白钓鱼灯买手客厅「全程无人手持固定三脚架走位 + 波斯地毯 `80°` 侧身插袋回眸 + 结尾迎面走近遮满镜头收尾」（`15s` / 7 镜），彻底解放双手插袋整领，自动剔除原片后期三格分屏与英文字幕水印！（详见 [案例 7](./examples/case7_templates_7_and_8_dual_angle_and_tripod.md)）
+- **`#0` 最高零改款铁律**：严禁篡改上传模特与产品图任何细节——松紧抽褶弯刀裤禁用“平滑高腰 / 直筒 / 立体压缝”防变异西装门襟扣，包包背法 100% 沿用原图绝不乱改手提，半身模特图已露领口优先同款顺延全塞腰。
+
+---
+
+## 🏠 `v1.5` 王牌：`模版6`（居家 `15s` 一镜到底）+ 双输入自适应 + Flow / `Omni 1.2 Flash` 支持
 
 ![模版6一镜到底百格逐帧图](./assets/template6_onetake_01s_storyboard.jpg)
 
@@ -44,7 +54,7 @@
 ```powershell
 # Windows PowerShell 全新安装
 git clone https://github.com/pusatpakaiankime-bit/video-reverse-replicate.git "$HOME\.gemini\config\skills\video-reverse-replicate"
-# 已有旧版升级至 v1.4.0
+# 已有旧版升级至 v1.6.0
 git -C "$HOME\.gemini\config\skills\video-reverse-replicate" pull
 ```
 
