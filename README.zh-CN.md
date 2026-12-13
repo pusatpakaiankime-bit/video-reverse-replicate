@@ -1,4 +1,4 @@
-# 🎬 `video-reverse-replicate` (`v1.4.0`) — 爆款视频帧级反推与任意产品/模特零翻车复刻 Skill
+# 🎬 `video-reverse-replicate` (`v1.5.0`) — 爆款视频帧级反推与任意产品/模特零翻车复刻 Skill
 
 <p align="center">
   <b>简体中文</b> ｜ <a href="./README.en.md">English</a> ｜ <a href="./README.md">中英双语主页 (Bilingual)</a> ｜ <a href="./docs/tutorial.zh-CN.md">📖 保姆级图文教程</a>
@@ -6,7 +6,17 @@
 
 ![全流程视觉展示](./assets/visual_showcase_comparison.jpg)
 
-**`video-reverse-replicate` (`v1.4.0`)** 是一款专为 **Google Antigravity** 打造的全局 AI 视频拆解与零翻车商品复刻技能，深度适配 **即梦 Seedance 2.5** 与 **ReelSmart (`HappyWan` / `Seedance 2.5`)** 自动提单生成。
+**`video-reverse-replicate` (`v1.5.0`)** 是一款专为 **Google Antigravity** 打造的全局 AI 视频拆解与零翻车商品复刻技能，深度适配 **即梦 Seedance 2.5**、**ReelSmart (`HappyWan` / `Seedance 2.5`)** 以及 **Google Flow / `Google Omni 1.2 Flash`** 单次 15 秒纯正向直出。
+
+---
+
+## 🏠 `v1.5` 全新升级：6 大内置爆款模版（新增 `模版6` 居家 `15s` 一镜到底）+ 双输入自适应 + Flow / `Omni 1.2 Flash` 支持
+
+![模版6一镜到底百格逐帧图](./assets/template6_onetake_01s_storyboard.jpg)
+
+- **`模版6` / `居家一镜到底`（`v1.5` 新增）**：源自东南亚 TikTok Shop `19万+` 播带货爆款，全程 `0 切镜` 连续 8 节拍（近景连退三步 → 展版型 → 左右摆胯 → 俏皮捧脸后勾腿 → 全身转身 → 二次展版型 → 叉腰摆胯 → 迎面走近挡镜收尾）。**同时支持「分开传产品图+模特图」与「已穿好四视图定妆卡单图」双输入自动适配**！（详见 [案例 6](./examples/case6_template6_onetake_and_omniflash.md)）
+- **双向时尚买手配装铁律**：单传上装自动配时髦高腰下装+鞋包；单传下装自动配时髦且绝不遮腰的全塞腰上装+鞋包，三点一线锁色。
+- **Google Flow / `Omni 1.2 Flash` 单次 15 秒纯正向语法**：自动去 `@图1` 专有符、去长串负面词防“粉红大象效应”，一键输出中英双语单框 15s 直出提示词。
 
 ---
 

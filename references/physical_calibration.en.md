@@ -1,4 +1,4 @@
-# Cross-Category Physical Calibration, Anti-Glitch Guardrails, 1:1 Zero-Drift & Elastic Duration Manual (`v1.4`)
+# Cross-Category Physical Calibration, Anti-Glitch Guardrails, 1:1 Zero-Drift & Multi-Model Syntax Manual (`v1.5`)
 
 When replacing products/models across reference videos, existing prompts, or the 5 built-in templates (`@Image1` product, `@Image2` model, optional `@Image3` clean background plate), strictly enforce the rules below.
 
@@ -34,6 +34,9 @@ When replacing products/models across reference videos, existing prompts, or the
   2. **User Uploads Hero BOTTOMS (`@Image1`: wide-leg pants, tailored trousers, jeans, midi/maxi skirts)** → Automatically pair a **chic WAIST-EXPOSING TOP + BAG + FOOTWEAR** that **100% showcases the hero bottoms' high waistband, pleats, center seams, and slant pockets** (e.g., fitted fine-rib crew-neck knit top or structured shirt neatly tucked into the high waist with zero bare midriff skin for hijabi models—**strictly forbidding loose long tops that cover the hero waistband**—while upgrading camera framing to low-angle full-body head-to-shoe shots for 3:7 supermodel leg proportions!).
 - **Fasteners & Cuffs**: Zipper ↔ unbuttoning resin buttons one by one ↔ gentle horizontal stretch of pullover rib crew-neck; elastic cuff ↔ smoothing flat buttoned cuff (3/4 sleeves auto-layer a cream fine-rib long-sleeve base top for hijabi models).
 - **3-Point Color Echo (`≤ 3` Main Colors)**: Match **`① Hijab/Earring color + ② Phone-case color (mirror mode) + ③ Bag/Shoe accent`** to the hero garment's dominant or embroidery color.
-- **Multi-Platform Reference Tag Formatting**:
-  - **Dreamina Seedance 2.5**: Use `@图1` / `@图2` / `@图3` (`@Image1`–`@Image3`).
-  - **ReelSmart (`HappyWan` / `Seedance 2.5`)**: Upload sequentially into `全能参考` and insert native interactive **`@图片1`**, **`@图片2`**, **`@图片3`** mention pills via the `@` popup selector inside the prompt editor.
+- **Multi-Platform & Multi-Model Syntax Auto-Adaptation (`v1.5` Upgraded)**:
+  - **Dreamina Seedance 2.5**: Use `@图1` / `@图2` / `@图3` with unified trailing `禁止出现：...` negative clause inside the single prompt block.
+  - **ReelSmart (`HappyWan` / `Seedance 2.5`)**: Upload sequentially into `全能参考` and insert native interactive **`@图片1`**, **`@图片2`**, **`@图片3`** mention pills via the `@` popup selector.
+  - **Google Flow / `Google Omni 1.2 Flash` / `Veo 3.1`**: Supports **native `15-second` single-pass generation**; strip Dreamina-only `@图1` tokens (use `from the reference image` / `参考图中的...`), and **strip long trailing negative keyword dumps** to avoid the "pink-elephant effect" where Google video models accidentally render mentioned forbidden items (use pure positive exclusivity phrasing such as `A single solo woman stands alone in a clean unobstructed room with zero text overlays`).
+- **4-View Turnaround & Dual-View Collage Anti-Clone Guardrail**:
+  - Whenever an uploaded reference image is a 4-view character turnaround sheet or front/back collage, explicitly state at the top: **`Note: the reference image is a multi-angle turnaround sheet of one single woman; only 1 solo woman appears in the real 3D room throughout (no multiple people standing side-by-side or white split-screen)`**.

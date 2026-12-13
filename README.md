@@ -1,4 +1,4 @@
-# 🎬 `video-reverse-replicate` (`v1.4.0`)
+# 🎬 `video-reverse-replicate` (`v1.5.0`)
 ### 爆款视频帧级反推与任意产品/模特零翻车复刻 Skill ｜ Frame-Accurate Viral Video Reverse & Zero-Glitch Product/Model Replication Skill
 
 <p align="center">
@@ -9,21 +9,30 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v1.4.0-FF6D00?style=flat-square" alt="v1.4.0" />
+  <img src="https://img.shields.io/badge/Version-v1.5.0-FF6D00?style=flat-square" alt="v1.5.0" />
   <img src="https://img.shields.io/badge/Antigravity-Global_Skill-4285F4?style=flat-square" alt="Antigravity Skill" />
-  <img src="https://img.shields.io/badge/Models-Seedance_2.5_%7C_ReelSmart_HappyWan-FF4B4B?style=flat-square" alt="Seedance 2.5 & HappyWan" />
+  <img src="https://img.shields.io/badge/Models-Seedance_2.5_%7C_HappyWan_%7C_Flow_Omni_1.2_Flash-FF4B4B?style=flat-square" alt="Seedance 2.5, HappyWan & Flow Omni 1.2 Flash" />
   <img src="https://img.shields.io/badge/Precision-0.03s_~_0.10s_FFmpeg_Grid-00C853?style=flat-square" alt="0.03s Frame Accuracy" />
-  <img src="https://img.shields.io/badge/Presets-5_Viral_Templates_+_3_1080P_Plates-7C4DFF?style=flat-square" alt="5 Presets" />
+  <img src="https://img.shields.io/badge/Presets-6_Viral_Templates_+_3_1080P_Plates-7C4DFF?style=flat-square" alt="6 Presets" />
 </p>
 
 ![Visual Showcase Comparison](./assets/visual_showcase_comparison.jpg)
 
 ---
 
-## 🌟 项目简介 / Overview (`v1.4` — 5 Flagship Presets, `6s–30s+` Elastic Duration & ReelSmart Auto-Gen Edition)
+## 🌟 项目简介 / Overview (`v1.5` — 6 Flagship Presets, Dual-Input One-Take & Google Flow / `Omni 1.2 Flash` Edition)
 
-- **🇨🇳 中文**：`video-reverse-replicate` (`v1.4`) 是面向 **Google Antigravity** 的全局视频反推与零翻车电商穿搭复刻技能，深度适配 **即梦 Seedance 2.5** 与 **ReelSmart (`HappyWan` / `Seedance 2.5`)** 自动提单生成。支持**三输入源**：① 参考视频 `0.03s~0.10s` 百格逐帧拉片、② 现成提示词跨类诊断改写、③ **免视频直调 5 大内置爆款模版库（含 3 张专属无字无路人 `1080×1920` 空镜背景底座 `@图3`）**。`v1.4` 重磅新增 **`模版4`（欧式街景三脚架同轴跳切拎包走秀）**、**`模版5`（落日梧桐逆光俯身按屏退步卡点）**、**原片 1:1 零跑偏校准三原则**，以及 **`6s–30s+` 抽屉式全时长弹性伸缩引擎**（拒绝慢动作注水，支持超 15 秒单次直出与双段硬切无缝接力）。
-- **🇬🇧 English**: `video-reverse-replicate` (`v1.4`) is a global **Google Antigravity** skill purpose-built for **Seedance 2.5 (Dreamina)** and **ReelSmart (`HappyWan` / `Seedance 2.5`)** automated browser submission. Supporting **triple input modes**—① reference videos via `0.03s–0.10s` `ffmpeg` frame grids, ② existing AI prompts, and ③ **5 zero-video built-in viral presets bundled with 3 exclusive text-free & pedestrian-free `1080×1920` background plates (`@Image3`)**—`v1.4` introduces **`Template 4` (European Avenue Locked-Tripod Depth Jump-Cut)**, **`Template 5` (Golden-Hour Sycamore Backlight Vlog-Hook)**, **1:1 Zero-Drift Fidelity Rules**, and a **`6s–30s+` Modular Drawer Elastic Duration Engine**.
+- **🇨🇳 中文**：`video-reverse-replicate` (`v1.5`) 是面向 **Google Antigravity** 的全局视频反推与零翻车电商穿搭复刻技能，深度适配 **即梦 Seedance 2.5**、**ReelSmart (`HappyWan` / `Seedance 2.5`)** 以及 **Google Flow / `Google Omni 1.2 Flash`** 单次 15 秒纯正向直出。支持**三输入源**：① 参考视频 `0.03s~0.10s` 百格逐帧拉片、② 现成提示词跨类诊断改写、③ **免视频直调 6 大内置爆款模版库（含多镜快切与 `15s` `0 切镜` 一镜到底两大流派 + 3 张专属 `1080×1920` 空镜底座）**。`v1.5` 新增 **`模版6`（温馨居家 `15s` 一镜到底俏皮退步试穿，支持「分开传产品+模特图」与「已穿好四视图定妆卡单图」双输入自动适配）**、**双向时尚买手成套配装铁律**与 **Flow / `Omni 1.2 Flash` 单次 15s 纯正向防污染语法**。
+- **🇬🇧 English**: `video-reverse-replicate` (`v1.5`) is a global **Google Antigravity** skill engineered for **Seedance 2.5 (Dreamina)**, **ReelSmart (`HappyWan` / `Seedance 2.5`)**, and **Google Flow / `Google Omni 1.2 Flash`** native 15-second single-pass generation. Supporting **triple input modes** and **6 zero-video built-in viral presets** (spanning multi-cut beat templates and **`Template 6`: `15s` Zero-Cut One-Take Home Try-On** with automatic routing between **separate SKU+Model images** and **pre-dressed 4-view turnaround sheets**), it enforces **Bidirectional Fashion-Buyer Styling**, **4 Anti-Glitch Guardrails**, and a **`6s–30s+` Modular Elastic Duration Engine**.
+
+---
+
+## 🏠 `v1.5` 重磅新增：`模版6`（居家 `15 秒` `0 切镜` 一镜到底俏皮试穿）+ 双输入自适应 & Flow / `Omni 1.2 Flash` 15s 直出
+
+![Template 6 0.1s One-Take Storyboards](./assets/template6_onetake_01s_storyboard.jpg)
+
+> 📄 **查看 `模版6` 双输入模式（分开传图 ↔ 四视图穿好单图）与 `Seedance / HappyWan / Flow Omni 1.2 Flash` 完整双语实战 (`Case 6`)**：
+> 👉 [**`examples/case6_template6_onetake_and_omniflash.md`**](./examples/case6_template6_onetake_and_omniflash.md)
 
 ---
 
@@ -63,6 +72,7 @@
 
 - 📄 [**Case 4 (`模版3`)：极简买手客厅全身镜对镜自拍 `ABA` 6 人设矩阵实战**](./examples/case4_template3_mirror_selfie_matrix.md)
 - 📄 [**Case 5 (`模版4` & `模版5`)：欧式街景同轴跳切 & 落日梧桐金色逆光双语实战（含 ReelSmart `HappyWan` 出片实录）**](./examples/case5_outdoor_street_templates_4_and_5.md)
+- 📄 [**Case 6 (`模版6` · `v1.5`)：居家 `15s` 一镜到底 `0 切镜` 俏皮试穿 + 四视图单图/分开传图自适应 + `Flow / Omni 1.2 Flash` 15s 直出**](./examples/case6_template6_onetake_and_omniflash.md)
 
 ---
 
@@ -90,16 +100,18 @@
 
 ---
 
-## ⌨️ 5 大内置模版与常用指令大全（双语）/ 5 Built-in Presets & Command Cheat Sheet
+## ⌨️ 6 大内置模版与常用指令大全（双语）/ 6 Built-in Presets & Command Cheat Sheet
 
 | 模式或模版口令 / Trigger | 上传素材顺序 / Attachments | 适用场景与核心卖点 / Highlights |
 | :--- | :--- | :--- |
-| **`用模版1`** / `Use Template 1` | `产品(@图1)` + `模特(@图2)` | **居家单侧伸手拆细节 + 35° 半侧身试穿（`16s`）**：右缘同源双臂+宽肩衣架防软衣缩水 |
+| **`用模版1`** / `Use Template 1` | `产品(@图1)` + `模特(@图2)` | **居家单侧伸手拆细节 + 35° 半侧身试穿（`16s` 9 镜）**：右缘同源双臂+宽肩衣架防软衣缩水 |
 | **`用模版2`** / `Use Template 2` | `产品(@图1)` + `模特(@图2)` | **实体女装店理货打包 + 推门出街走秀（`16s/28s`）**：平板/纸袋/门把全程锁手 |
 | **`用模版3`** / `Use Template 3` | `产品(@图1)` + `模特(@图2)` + [`客厅空镜(@图3)`](./resources/studio_mirror_bg_1080x1920.png) | **极简黑白买手客厅全身镜对镜自拍 `ABA`（`10s–16s`）**：`3A~3F` 6 人设自动匹配，三点锁色 |
-| **`用模版4`** / `Use Template 4` *(`v1.4`)* | `产品(@图1)` + `模特(@图2)` + [`欧式街景(@图3)`](./resources/european_street_bg_1080x1920.png) | **欧式古典街景三脚架同轴跳切拎包走秀（`10s` 原生 / `8s–25s+`）**：高冷松弛气场 + 扬包跳帧上肩 |
-| **`用模版5`** / `Use Template 5` *(`v1.4`)* | `产品(@图1)` + `模特(@图2)` + [`落日梧桐(@图3)`](./resources/sunset_sycamore_street_bg_1080x1920.png) | **落日梧桐老街金色逆光俯身按屏退步卡点（`9s` 原生 / `6s–30s+` 弹性）**：真人按屏退步开场 + 橙金发丝逆光 |
-| **`到 ReelSmart 用 HappyWan 生成`** *(`v1.4`)* | 在生成好提示词与空镜后直接发送口令 | 自动通过 `ego-browser` 上传三图、插入原生 `@图片1~3` 交互标签并提交 `HappyWan` / `Seedance 2.5` 渲染 |
+| **`用模版4`** / `Use Template 4` | `产品(@图1)` + `模特(@图2)` + [`欧式街景(@图3)`](./resources/european_street_bg_1080x1920.png) | **欧式古典街景三脚架同轴跳切拎包走秀（`10s` 原生 / `8s–25s+`）**：高冷松弛气场 + 扬包跳帧上肩 |
+| **`用模版5`** / `Use Template 5` | `产品(@图1)` + `模特(@图2)` + [`落日梧桐(@图3)`](./resources/sunset_sycamore_street_bg_1080x1920.png) | **落日梧桐老街金色逆光俯身按屏退步卡点（`9s` 原生 / `6s–30s+` 弹性）**：真人按屏退步开场 + 橙金发丝逆光 |
+| **`用模版6`** / `Use Template 6` *(`v1.5`)* | `产品(@图1)+模特(@图2)` **或** `已穿好四视图单图(@图1)` | **温馨居家 `15s` `0 切镜` 一镜到底俏皮退步试穿**：退步→展版型→俏皮捧脸后勾腿→转身→叉腰摆胯→走近挡镜；双输入自动适配 |
+| **`给 Flow / OmniFlash 1.2 用`** *(`v1.5`)* | 配合任意模版或反推结果发送 | 自动切换为 Google 系**单次 `15 秒` 纯正向无负面词污染双语语法**（移除 `@图1` 专有符与粉红大象负面串） |
+| **`到 ReelSmart 用 HappyWan 生成`** | 在生成好提示词与空镜后发送 | 自动通过 `ego-browser` 上传素材、插入原生 `@图片1~3` 交互标签并提交 `HappyWan` / `Seedance 2.5` 渲染 |
 
 ---
 

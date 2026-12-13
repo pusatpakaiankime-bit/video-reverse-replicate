@@ -1,4 +1,4 @@
-# 🎬 `video-reverse-replicate` (`v1.4.0`) — Frame-Accurate Viral Video Reverse & Zero-Glitch Replication Skill
+# 🎬 `video-reverse-replicate` (`v1.5.0`) — Frame-Accurate Viral Video Reverse & Zero-Glitch Replication Skill
 
 <p align="center">
   <a href="./README.zh-CN.md">简体中文</a> ｜ <b>English</b> ｜ <a href="./README.md">Bilingual Home (中英双语)</a> ｜ <a href="./docs/tutorial.en.md">📖 Illustrated Tutorial</a>
@@ -6,7 +6,17 @@
 
 ![Visual Showcase Banner](./assets/visual_showcase_comparison.jpg)
 
-**`video-reverse-replicate` (`v1.4.0`)** is a global AI skill for **Google Antigravity**, engineered for **Seedance 2.5 (Dreamina)** and **ReelSmart (`HappyWan` / `Seedance 2.5`)** automated browser generation.
+**`video-reverse-replicate` (`v1.5.0`)** is a global AI skill for **Google Antigravity**, engineered for **Seedance 2.5 (Dreamina)**, **ReelSmart (`HappyWan` / `Seedance 2.5`)**, and **Google Flow / `Google Omni 1.2 Flash`** native 15-second single-pass generation.
+
+---
+
+## 🏠 New in `v1.5`: `Template 6` (`15s` Zero-Cut One-Take Home Try-On), Dual-Input Routing & Flow / `Omni 1.2 Flash` Support
+
+![Template 6 0.1s One-Take Storyboards](./assets/template6_onetake_01s_storyboard.jpg)
+
+- **`Template 6` (`模版6` / `居家一镜到底` — `v1.5` NEW)**: Distilled from a 191K-view SEA TikTok Shop hit—a `15s` unbroken `0-cut` 8-beat try-on (*step-back reveal → garment showcase → hip sway → playful cheek-pose backward kick → spin → second showcase → hands-on-waist sway → walk-up lens block*) with **Dual-Input Auto-Routing** between **separate SKU+Model images** and **pre-dressed 4-view turnaround sheets**! ([Case 6](./examples/case6_template6_onetake_and_omniflash.md))
+- **Bidirectional Fashion-Buyer Styling Law**: Upload a top → auto-pairs trend-forward bottoms, bag & shoes; upload bottoms → auto-pairs a chic waist-exposing tucked top, bag & shoes (`≤ 3` main colors).
+- **Google Flow / `Omni 1.2 Flash` 15s Single-Pass Syntax**: Strips Dreamina-only `@图1` tokens and trailing negative keyword dumps (avoiding the "pink-elephant effect") in favor of pure positive single-actor exclusivity phrasing.
 
 ---
 
