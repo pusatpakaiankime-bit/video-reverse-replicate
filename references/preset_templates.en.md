@@ -1,10 +1,10 @@
-# Built-in Viral Preset Templates Library (`v1.6` — 8 Flagship Presets, Dual-Input Auto-Routing & `6s–30s+` Elastic Duration Engine)
+# Built-in Viral Preset Templates Library (`v1.7` — 9 Flagship Presets, Dual-Input Auto-Routing & `6s–30s+` Elastic Duration Engine)
 
-When the user uploads **product/model images (either separate images or a pre-dressed 4-view turnaround sheet) without a reference video or source text prompt**, and invokes **`Use Template 1` ~ `Use Template 8`** (`用模版1` ~ `用模版8`), load the corresponding per-second storyboard skeleton below and combine with [physical_calibration.en.md](./physical_calibration.en.md) under the **#0 Zero-Tolerance Pixel Fidelity Law**.
+When the user uploads **product/model images (either separate images or a pre-dressed 4-view turnaround sheet) without a reference video or source text prompt**, and invokes **`Use Template 1` ~ `Use Template 9`** (`用模版1` ~ `用模版9`), load the corresponding per-second storyboard skeleton below and combine with [physical_calibration.en.md](./physical_calibration.en.md) under the **#0 Zero-Tolerance Pixel Fidelity Law**.
 
 ---
 
-## Available 8 Preset Templates Overview
+## Available 9 Preset Templates Overview
 
 | Preset ID & Trigger | Preset Name & Bundled `1080×1920` Empty Plate (`@Image3`) | Native Duration & Elastic Range | Anti-Glitch Safety Guardrails | Best Hero Categories |
 | :--- | :--- | :--- | :--- | :--- |
@@ -15,7 +15,8 @@ When the user uploads **product/model images (either separate images or a pre-dr
 | **`Template 5`** (`模版5` / `落日街拍`) | **Golden-Hour Sycamore Street Backlight · Self-Tap Step-Back Hook + Front/Side Beat Cuts**<br>*Plate*: [`resources/sunset_sycamore_street_bg_1080x1920.png`](../resources/sunset_sycamore_street_bg_1080x1920.png) | Native `9s/10s` (7 cuts)<br>Elastic `6s–30s+` | `0–2.5s` bend-forward lens-tap & 3-step backward walk breaks AI mannequin stiffness, `4000K` sunset golden hair rim-light, hand-to-chest / hands-on-hips / folded-arms locks | **Outdoor Vibe Flagship** for fitted knits, lace/bow tops, shirts, dresses, pleated skirts |
 | **`Template 6`** (`模版6` / `居家一镜到底`) | **Cozy Home Dressing Corner · `15s` Zero-Cut One-Take Playful Step-Back Try-On**<br>*Distilled from 191K-View SEA TikTok Shop Hit* | Native `15s` (**0 Cuts, Continuous 8 Beats**)<br>Elastic `10s–20s` | **Dual-Input Auto-Routing (Separate SKU+Model ↔ Pre-Dressed 4-View Sheet)**; mirror-free background; top hem pinch ↔ elastic waistband stretch + pocket hand-in; playful cheek-pose back-kick + walk-up single-hand lens block | **SEA TikTok Shop High-Conversion Flagship** for elastic high-waisted wide-leg trousers, short jackets, casual shirts, full outfits |
 | **`Template 7`** (`模版7` / `双机位俯拍对镜`) | **Mid-Century Walnut Studio · `45°` High-Angle Photo-Booth ⇄ Eye-Level Full-Length Mirror Dual-Camera Beat Cuts (`v1.6` NEW)**<br>*Distilled from TikTok `@xdlnee` Viral Dual-POV Hit* | Native `15s` (**10 Crisp Hard Cuts, Dual Locked Cameras**)<br>Elastic `10s–24s` | **Dual-Input Auto-Routing** + **#0 Zero-Mutation Fidelity** (bans suit-trouser words on elastic barrel pants; strictly locks exact bag carry style); blank white art book (0 gibberish); `45°` cheek rest, playful back-kick shoe reveal, vintage compact camera selfie & wink/air-kiss + `3.7s` full-length mirror hero hold | **Sweet-Chic / K-Fashion / Smart-Casual All-Rounder** for tweed jackets, cropped twill jackets, elastic barrel-leg trousers, full outfits & shoes/bags |
-| **`Template 8`** (`模版8` / `三脚架冷飒客厅`) | **Minimalist Monochrome Arched-Lamp Living Room · Hands-Free Locked-Tripod Editorial Walk & Walk-Up Lens-Cover Finale (`v1.6` NEW)**<br>*Distilled from TikTok `@uceeyyyyy` Cool-Chic Editorial Hit* | Native `15s` (**7 Crisp Hard Cuts, Zero Handheld Phone**)<br>Elastic `10s–24s` | **Dual-Input Auto-Routing**; frees both hands completely for pockets/collar/strap anchoring; strips original 3-panel collage & English caption overlay into clean full-screen half-body fabric close-up; sunglasses-free hijab-edge touch; `80°` Persian-rug look-back + 5-step walk-up chest lens-cover finale | **Cool-Chic Editorial Buyer Flagship** for utility shirt-jackets, high-waisted pleated/seamed wide-leg trousers, crossbody bags & chunky sneakers |
+| **`Template 8`** (`模版8` / `三脚架冷飒客厅`) | **Minimalist Monochrome Arched-Lamp Living Room · Hands-Free Locked-Tripod Editorial Walk & Walk-Up Lens-Cover Finale**<br>*Distilled from TikTok `@uceeyyyyy` Cool-Chic Editorial Hit* | Native `15s` (**7 Crisp Hard Cuts, Zero Handheld Phone**)<br>Elastic `10s–24s` | **Dual-Input Auto-Routing**; frees both hands completely for pockets/collar/strap anchoring; strips original 3-panel collage & English caption overlay into clean full-screen half-body fabric close-up; sunglasses-free hijab-edge touch; `80°` Persian-rug look-back + 5-step walk-up chest lens-cover finale | **Cool-Chic Editorial Buyer Flagship** for utility shirt-jackets, high-waisted pleated/seamed wide-leg trousers, crossbody bags & chunky sneakers |
+| **`Template 9`** (`模版9` / `转身秒换装`) | **Sheer-Curtain Minimalist Studio · Hanger Close-Up Hook + Spin-to-Transform 3-Looks / 3-Colorways Multi-Framing Beat Show (`v1.7` NEW)**<br>*Distilled from TikTok `@renasoniaaa` Viral Studio Lookbook* | Native `15s` (**12 Crisp Hard Cuts: Wide ⇄ 3/4 ⇄ Torso/Waist Close-Up**)<br>Elastic `10s–24s` | **Dual-Mode Auto-Routing (1-SKU Styled 3 Ways ↔ 1-Style 3-Colorways Spin Swap)**; `0.5s` hanger macro hook + spin-motion hard-cut outfit transform; auto-adapts high-knee pose to graceful rear toe-tap for fitted mermaid maxi skirts to avoid fabric clipping; caption-free clean studio | **1-Item-3-Ways & Multi-Colorway Conversion Powerhouse** for high-waisted mermaid maxi skirts, flared pants, raglan tees & multi-vibe styling showcases |
 
 ---
 
@@ -96,6 +97,33 @@ When the user uploads **product/model images (either separate images or a pre-dr
   - `8.4–10.6s` (Shot 5 · Hard Cut Full-Screen Half-Body Fabric & Waistband Close-Up): Slightly angled front, both hands lightly adjusting collar, then right hand gliding smoothly down chest flap pocket to highlight washed-twill/knit texture, bag strap, and elastic waistband.
   - `10.6–12.4s` (Shot 6 · Hard Cut Full-Body Stepped-Leg Seam Showcase): Front-facing relaxed stance on rug, left hand in left pocket, right hand on strap, stepping right foot half a step forward to emphasize vertical center-front leg seams and structured drape.
   - `12.4–15.0s` (Shot 7 · Locked Tripod Walk-Up Chest Lens-Cover Finale): Starting near back cabinet rug with a confident subtle smile, walking five relaxed strides straight forward along center axis toward the fixed camera until her chest fabric fills and cleanly covers the lens at the finale.
+
+---
+
+## Template 9 Skeleton (`v1.7` NEW): Sheer-Curtain Minimalist Studio · Hanger Hook + Spin-to-Transform 3-Looks / 3-Colorways (`15s` / 12 Cuts)
+
+- **Locked Minimalist Studio Plate (Zero Camera Pan/Tilt/Zoom — Crisp Hard Cuts Across Wide, 3/4, and Close-Up Framing)**:
+  Floor-to-ceiling sheer ivory pleated gauze backdrop curtain, matte black metal garment rack on the left hung with minimalist black/ivory pieces, 3-tier silver tubular chrome glass rolling cart on the right holding a half-open silver laptop with blank black screen and plain unbranded books, smooth pale warm-grey matte floor, even `5100K` soft front-left diffused studio daylight, zero on-screen captions or watermarks.
+- **Dual-Mode Auto-Routing (Strictly Enforces `#0` Zero-Mutation Law)**:
+  1. **Mode A (Single Hero SKU `@Image1` + Model `@Image2` → "1-Item Styled 3 Ways" Spin-to-Transform)**:
+     - Locks 100% of `@Image1` exact color, waistband, pockets, and silhouette unchanged across all 3 outfits (zero colorway hallucination!).
+     - Opens in sleek all-black base holding `@Image1` on a white clip/garment hanger → `0.5s` macro hanger hold → spin-to-transform into **Look 1 (Seamless Commuter inheriting `@Image2`'s portrait collar)** → back-turn showcasing rear darts/cut spinning into **Look 2 (Cream Ribbed Knit Quiet-Luxury)** → hard cut into **Look 3 (Espresso Base + Cropped Oatmeal Jacket Modern Chic)**.
+     - All 3 paired tops are neatly tucked or cropped right at the high waistband (never hiding pockets/waistband); when showcasing fitted mermaid maxi skirts, automatically replaces the high-knee flamingo pose with a graceful **hands-near-back-hair + rear-toe-tap ankle tilt** to prevent skirt clipping.
+  2. **Mode B (2–3 Colorways `@Image1–@Image3` + Model `@Image4` → Original "1-Style 3-Colorways" Spin-to-Transform)**:
+     - Opens holding all 3 colorways stacked on white hangers → spins seamlessly through all 3 colorways, each paired with distinct fashion-buyer bottoms & statement bags (supports single-pass `15s` omni-reference or 3×`5s` zero-bleed hard-cut splice).
+- **Locked `15.0s` 4-Act 12-Cut Timeline**:
+  - `0.0–1.1s` (Shot 1 · Wide Hanger Lift): In all-black base, swinging `@Image1` on a white hanger from right side up to chest and fanning out cleanly toward lens.
+  - `1.1–1.6s` (Shot 2 · Hanger Macro Close-Up): Crisp hard cut holding the hung hero garment dead-center filling frame, gently swaying to spotlight waistband/collar/pockets & fabric texture.
+  - `1.6–2.4s` (Shot 3 · Wide Spin-to-Transform): Embracing hanger close to chest, stepping half-step back and spinning clockwise—hard-cutting on the right-rear turn at `2.4s` into Look 1.
+  - `2.4–3.1s` (Shot 4 · Look 1 Wide Motion-Match Reveal): Seamlessly finishing the clockwise spin to face front in Look 1, skirt/hem settling gracefully.
+  - `3.1–4.2s` (Shot 5 · Look 1 Waist/Torso Close-Up): Gently brushing smooth waistband/hem then slipping fingers cleanly into left curved slant pocket.
+  - `4.2–5.7s` (Shot 6 · Look 1 Coaxial 3-Beat Jump-Cut Poses): `4.2–4.7s` folded arms gentle tilt → `4.7–5.2s` playful hands-behind-head + lifted knee (pants) or graceful rear toe-tap (fitted skirt) → `5.2–5.7s` grounded hands-on-hips smile.
+  - `5.7–6.9s` (Shot 7 · Look 1 Back-Turn Spin into Look 2): Showing rear darts/silhouette (when 3-view/back photo exists; otherwise `80°` side look-back) and spinning clockwise into hard-cut Look 2 at `6.9s`.
+  - `6.9–8.5s` (Shot 8 · Look 2 Wide Reveal + Folded-Arms Jump-Cut): Completing spin into Look 2 with fluid hem swirl; `7.8s` coaxial cut to arms crossed warm smile.
+  - `8.5–9.6s` (Shot 9 · Look 2 Waist/Torso Close-Up): Angled `20°`, both hands tucked cleanly into side pockets highlighting fabric & proportion contrast.
+  - `9.6–11.1s` (Shot 10 · Look 2 3/4 Playful Touch + Wide Bag Hold): `9.6–10.3s` 3/4 medium shot lightly touching earring/temple hair tilting head playfully; `10.3–11.1s` wide shot holding bag naturally at right leg, hard-cutting to Look 3 at `11.1s`.
+  - `11.1–12.4s` (Shot 11 · Look 3 Wide Reveal + 3/4 Cuff Adjust): `11.1–11.8s` instant switch to Look 3 pivoting front; `11.8–12.4s` 3/4 shot smoothing right cuff with left hand.
+  - `12.4–15.0s` (Shot 12 · Look 3 Dual-Pocket Close-Up + Wide Smile Finale): `12.4–13.7s` torso/waist close-up with both hands in side pockets showcasing layered textures & hardware bag strap; `13.7–15.0s` final wide studio cut stepping slightly forward with hands in pockets and bright relaxed smile hold.
 
 ---
 

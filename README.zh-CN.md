@@ -1,4 +1,4 @@
-# 🎬 `video-reverse-replicate` (`v1.6.0`) — 爆款视频帧级反推与任意产品/模特零翻车复刻 Skill
+# 🎬 `video-reverse-replicate` (`v1.7.0`) — 爆款视频帧级反推与任意产品/模特零翻车复刻 Skill
 
 <p align="center">
   <b>简体中文</b> ｜ <a href="./README.en.md">English</a> ｜ <a href="./README.md">中英双语主页 (Bilingual)</a> ｜ <a href="./docs/tutorial.zh-CN.md">📖 保姆级图文教程</a>
@@ -6,11 +6,19 @@
 
 ![全流程视觉展示](./assets/visual_showcase_comparison.jpg)
 
-**`video-reverse-replicate` (`v1.6.0`)** 是一款专为 **Google Antigravity** 打造的全局 AI 视频拆解与零翻车商品复刻技能，深度适配 **即梦 Seedance 2.5**、**ReelSmart (`HappyWan` / `Seedance 2.5`)** 以及 **Google Flow / `Google Omni 1.2 Flash`** 单次 15 秒纯正向直出。
+**`video-reverse-replicate` (`v1.7.0`)** 是一款专为 **Google Antigravity** 打造的全局 AI 视频拆解与零翻车商品复刻技能，深度适配 **即梦 Seedance 2.5**、**ReelSmart (`HappyWan` / `Seedance 2.5`)** 以及 **Google Flow / `Google Omni 1.2 Flash`** 单次 15 秒纯正向直出。
 
 ---
 
-## 📸 `v1.6` 全新升级：8 大内置爆款模版（新增 `模版7` 双机位俯拍对镜 & `模版8` 三脚架冷飒客厅）+ `#0` 零改款最高铁律
+## ✨ `v1.7` 全新升级：9 大内置爆款模版（新增 `模版9` 极简米白纱帘工作室 · 挂衣怼镜 + 一款三穿/一衣三色转身秒换装）
+
+![模版9 挂衣怼镜与转身秒换装 8 格分镜海报](./assets/template9_spin_transform_3looks_storyboard.jpg)
+
+- **`模版9` / `转身秒换装`（`v1.7` 新增）**：源自 TikTok `@renasoniaaa` 爆款工作室换装 Lookbook，全程锁定米白竖褶纱帘 + 黑金属挂衣架 + 银色三层玻璃滑轮边几，通过 **「0.5s 挂衣架怼镜开场 → 原地顺时针转身动作接力秒换装 → 全景 / 七分景 / 胸腰特写高频三档硬切 + 同轴三连卡点跳切」**（`15s` / 12 镜），智能双模适配 **「1 件主推单品一裙/一衣三穿」** 与 **「同款 2～3 色秒换装」**！（详见 [案例 8](./examples/case8_template9_spin_transform_3looks.md)）
+
+---
+
+## 📸 `v1.6` 王牌：`模版7` 双机位俯拍对镜 & `模版8` 三脚架冷飒客厅 + `#0` 零改款最高铁律
 
 ![模版7与模版8百格逐帧分镜对照](./assets/templates_7_8_dual_angle_and_tripod_storyboards.jpg)
 
@@ -54,7 +62,7 @@
 ```powershell
 # Windows PowerShell 全新安装
 git clone https://github.com/pusatpakaiankime-bit/video-reverse-replicate.git "$HOME\.gemini\config\skills\video-reverse-replicate"
-# 已有旧版升级至 v1.6.0
+# 已有旧版升级至 v1.7.0
 git -C "$HOME\.gemini\config\skills\video-reverse-replicate" pull
 ```
 

@@ -1,4 +1,4 @@
-# 🎬 `video-reverse-replicate` (`v1.6.0`) — Frame-Accurate Viral Video Reverse & Zero-Glitch Replication Skill
+# 🎬 `video-reverse-replicate` (`v1.7.0`) — Frame-Accurate Viral Video Reverse & Zero-Glitch Replication Skill
 
 <p align="center">
   <a href="./README.zh-CN.md">简体中文</a> ｜ <b>English</b> ｜ <a href="./README.md">Bilingual Home (中英双语)</a> ｜ <a href="./docs/tutorial.en.md">📖 Illustrated Tutorial</a>
@@ -6,11 +6,19 @@
 
 ![Visual Showcase Banner](./assets/visual_showcase_comparison.jpg)
 
-**`video-reverse-replicate` (`v1.6.0`)** is a global AI skill for **Google Antigravity**, engineered for **Seedance 2.5 (Dreamina)**, **ReelSmart (`HappyWan` / `Seedance 2.5`)**, and **Google Flow / `Google Omni 1.2 Flash`** native 15-second single-pass generation.
+**`video-reverse-replicate` (`v1.7.0`)** is a global AI skill for **Google Antigravity**, engineered for **Seedance 2.5 (Dreamina)**, **ReelSmart (`HappyWan` / `Seedance 2.5`)**, and **Google Flow / `Google Omni 1.2 Flash`** native 15-second single-pass generation.
 
 ---
 
-## 📸 New in `v1.6`: 8 Flagship Presets (`Template 7` Dual-POV Studio & `Template 8` Hands-Free Tripod Room) + `#0` Zero-Mutation Law
+## ✨ New in `v1.7`: 9 Flagship Presets (`Template 9` Sheer-Curtain Studio · Hanger Hook + Spin-to-Transform 3-Looks / 3-Colorways)
+
+![Template 9 8-Frame Storyboard Showcase](./assets/template9_spin_transform_3looks_storyboard.jpg)
+
+- **`Template 9` (`模版9` / `转身秒换装` — `v1.7` NEW)**: Distilled from TikTok `@renasoniaaa`'s viral studio lookbook—locked in a clean ivory sheer-curtain studio with black garment rack & 3-tier chrome glass cart, delivering a **`0.5s` hanger close-up hook → clockwise spin-to-transform motion-match cuts → rapid Wide ⇄ 3/4 ⇄ Torso/Waist close-up beat show (`15s` / 12 cuts)** with dual-mode auto-routing (**1-SKU styled 3 ways ↔ 1-style 3 colorways**)! ([Case 8](./examples/case8_template9_spin_transform_3looks.md))
+
+---
+
+## 📸 Flagship `v1.6`: `Template 7` Dual-POV Studio & `Template 8` Hands-Free Tripod Room + `#0` Zero-Mutation Law
 
 ![Templates 7 & 8 0.1s Storyboard Grids](./assets/templates_7_8_dual_angle_and_tripod_storyboards.jpg)
 
@@ -54,7 +62,7 @@
 ```powershell
 # Windows PowerShell (Fresh Install)
 git clone https://github.com/pusatpakaiankime-bit/video-reverse-replicate.git "$HOME\.gemini\config\skills\video-reverse-replicate"
-# Upgrade existing install to v1.6.0
+# Upgrade existing install to v1.7.0
 git -C "$HOME\.gemini\config\skills\video-reverse-replicate" pull
 ```
 
