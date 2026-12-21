@@ -1,4 +1,4 @@
-# 🎬 `video-reverse-replicate` (`v1.7.0`) — 爆款视频帧级反推与任意产品/模特零翻车复刻 Skill
+# 🎬 `video-reverse-replicate` (`v1.8.0`) — 爆款视频帧级反推与任意产品/模特零翻车复刻 Skill
 
 <p align="center">
   <b>简体中文</b> ｜ <a href="./README.en.md">English</a> ｜ <a href="./README.md">中英双语主页 (Bilingual)</a> ｜ <a href="./docs/tutorial.zh-CN.md">📖 保姆级图文教程</a>
@@ -6,11 +6,21 @@
 
 ![全流程视觉展示](./assets/visual_showcase_comparison.jpg)
 
-**`video-reverse-replicate` (`v1.7.0`)** 是一款专为 **Google Antigravity** 打造的全局 AI 视频拆解与零翻车商品复刻技能，深度适配 **即梦 Seedance 2.5**、**ReelSmart (`HappyWan` / `Seedance 2.5`)** 以及 **Google Flow / `Google Omni 1.2 Flash`** 单次 15 秒纯正向直出。
+**`video-reverse-replicate` (`v1.8.0`)** 是一款专为 **Google Antigravity** 打造的全局 AI 视频拆解与零翻车商品复刻技能，深度适配 **即梦 Seedance 2.5**、**ReelSmart (`HappyWan` / `Seedance 2.5`)** 以及 **Google Flow / `Google Omni 1.2 Flash`** 单次 15 秒纯正向直出，并内置 **对标原装音乐无损合成（V1+V2）** 与 **Lark / Google Drive / 中台归档闭环**。
 
 ---
 
-## ✨ `v1.7` 全新升级：9 大内置爆款模版（新增 `模版9` 极简米白纱帘工作室 · 挂衣怼镜 + 一款三穿/一衣三色转身秒换装）
+## 🔥 `v1.8` 全新升级：11 大内置爆款模版 + 第 4 张无字空镜底座 + 原装音乐无损合成与 Lark 归档闭环
+
+![模版10与模版11 5格真机成片展示](./assets/templates_10_11_fluted_studio_and_1item3ways.jpg)
+
+- **`模版10` / `格栅柜对镜`（`v1.8` 新增）**：源自 TikTok `@_outfitalesha_` 2026 新布景爆款，附第 4 张零文字空镜底座 [`resources/fluted_cabinet_studio_bg_1080x1920.png`](./resources/fluted_cabinet_studio_bg_1080x1920.png)（彻底剔除 `505`/`ESSENTIALS` 乱码），内置 **`10A` 挽托特包 3 动作防同质化变体**、**`10B` 理肩带→`1.22×` 近景秀华夫格→抚头巾/撩发** 与 **`10C` 极简换重心**，全程 0 背转、头巾/长发通吃！（详见 [案例 9](./examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md)）
+- **`模版11` / `一品三搭`（`v1.8` 新增）**：暖米灰竖纹墙 + 居中银色滚轮挂衣架工作室，第 0 秒直接穿着主推下装通过 **`0–1s` 三连闪现剧透钩子** + **3 次无头下装/腰头大特写**打透卖点（已实测灯芯绒直筒宽松长裤 `1324–1326`）。
+- **无损原声配乐与多端防坑归档**：成片经 `ffmpeg -xerror` + 首帧睁眼/3fps 验收后，保留 V1 原片留档并用 `-c:v copy` 无损合成对标原装音乐（`V2 BGM`，末尾 `0.26s` 淡出），支持 ReelSmart 线路预检、3MB 分片无超时拉片与 Lark `PRODUCT` `C` 列 `BACKGROUND` 非破坏性多版本追加！
+
+---
+
+## ✨ `v1.7` 王牌：`模版9` 极简米白纱帘工作室 · 挂衣怼镜 + 一款三穿/一衣三色转身秒换装
 
 ![模版9 挂衣怼镜与转身秒换装 8 格分镜海报](./assets/template9_spin_transform_3looks_storyboard.jpg)
 
@@ -62,7 +72,7 @@
 ```powershell
 # Windows PowerShell 全新安装
 git clone https://github.com/pusatpakaiankime-bit/video-reverse-replicate.git "$HOME\.gemini\config\skills\video-reverse-replicate"
-# 已有旧版升级至 v1.7.0
+# 已有旧版升级至 v1.8.0
 git -C "$HOME\.gemini\config\skills\video-reverse-replicate" pull
 ```
 

@@ -1,6 +1,6 @@
-# Cross-Category Physical Calibration, Zero-Mutation Fidelity, Anti-Glitch Guardrails & Multi-Model Syntax Manual (`v1.6`)
+# Cross-Category Physical Calibration, Zero-Mutation Fidelity, Anti-Glitch Guardrails, Multi-Model Syntax & Post-Production Archiving Manual (`v1.8`)
 
-When replacing products/models across reference videos, existing prompts, or the **8 built-in templates** (`@Image1` product, `@Image2` model, optional `@Image3` clean background plate), strictly enforce the **#0 Supreme Zero-Mutation Fidelity Law** and rules below.
+When replacing products/models across reference videos, existing prompts, or the **11 built-in templates** (`@Image1` product, `@Image2` model, optional `@Image3` clean background plate), strictly enforce the **#0 Supreme Zero-Mutation Fidelity Law** and rules below.
 
 ---
 
@@ -47,5 +47,22 @@ When replacing products/models across reference videos, existing prompts, or the
   - **Dreamina Seedance 2.5**: Use `@图1` / `@图2` / `@图3` with unified trailing `禁止出现：...` negative clause inside the single prompt block.
   - **ReelSmart (`HappyWan` / `Seedance 2.5`)**: Upload sequentially into `全能参考` and insert native interactive **`@图片1`**, **`@图片2`**, **`@图片3`** mention pills via the `@` popup selector.
   - **Google Flow / `Google Omni 1.2 Flash` / `Veo 3.1`**: Supports **native `15-second` single-pass generation**; strip Dreamina-only `@图1` tokens (use `from the reference image` / `参考图中的...`), and **strip long trailing negative keyword dumps** to avoid the "pink-elephant effect" where Google video models accidentally render mentioned forbidden items (use pure positive exclusivity phrasing such as `A single solo woman stands alone in a clean unobstructed room with zero text overlays`).
-- **4-View Turnaround & Dual-View Collage Anti-Clone Guardrail**:
-  - Whenever an uploaded reference image is a 4-view character turnaround sheet or front/back collage, explicitly state at the top: **`Note: the reference image is a multi-angle turnaround sheet of one single woman; only 1 solo woman appears in the real 3D room throughout (no multiple people standing side-by-side or white split-screen)`**.
+- **4-View Turnaround, Dual-View Collage & E-Commerce Fabric-Zoom Bubble Anti-Clone Guardrail**:
+  - Whenever an uploaded reference image is a 4-view character turnaround sheet, front/back collage, or product detail card containing circular fabric zoom bubbles / English spec labels, explicitly state at the top: **`Note: @Image1 is solely a multi-angle & fabric-zoom reference sheet of one single garment and @Image2 is a solo portrait; only 1 solo woman appears in the real 3D room throughout (no multiple people standing side-by-side, white split-screen, circular fabric zoom overlays, or text labels)`**.
+- **Specialty Fabric & Silhouette Locks (`v1.8` NEW)**:
+  - **Color-Block Waffle Knit Long-Sleeve Tops**: Lock 3D square waffle-knit texture (`Waffle Knit`), curved chest-to-upper-sleeve color-block seam, ribbed crew-neck, and **untucked loose hem draping cleanly over upper hips**; highlight the waffle texture cleanly in Template 10's `1.18×–1.22×` coaxial B-shot close-up. When batching multiple colorways in the same studio plate, vary both paired bottoms (e.g., matte black pleated wide trousers / cool smoke-grey wide trousers / creamy ivory wide trousers) and micro-actions so outputs never look copy-pasted.
+  - **Corduroy Straight-Cut Loose-Fit Pants**: Lock fine vertical corduroy wales, full-circumference multi-stitch elastic high waist, front cream flat cotton drawstring bow, side slant pockets, and straight puddle hem covering shoes (**strictly forbidding tapered jogger cuffs or exposed ankles**), always paired with tucked or waist-cropped tops exposing the drawstring waistband cleanly.
+
+---
+
+## 4. ReelSmart Automation, Lossless Original-Audio Muxing & Non-Destructive Multi-Platform Archiving (`v1.8` NEW)
+
+1. **ReelSmart Pre-Submit & Chunked Download Guardrails**:
+   - Check `/api/available-models?category=video&grid=1` before submitting to verify target lane (`economy` vs `fast`) availability & exact credit price; if a spec shows `null` (`暂不可用`) or returns `HTTP 409 MARGIN_GUARD` (`not_charged`), report immediately without silently switching to a higher-cost tier.
+   - Insert native interactive `@图片1` / `@图片2` / `@图片3` mention pills via the `@` popup and assert `ords === expectedRefs`, `rawAtCount === 0`, and `mentionNodes === expectedPills` before clicking generate.
+   - Download `15MB+` 720P/1080P outputs via asynchronous in-browser `fetch` transferred in `3MB` chunks to avoid 15s evaluation timeouts, then call `task.finish({ keep: [] })`.
+2. **Strict Decode Audit + Lossless Original-Music Muxing (`V1 Original` + `V2 BGM`)**:
+   - Validate every downloaded V1 MP4 via `ffmpeg -v error -xerror -i V1.mp4 -f null -` and visually inspect `opening_{id}.jpg` (confirm eyes open!), `3fps` contact sheet, and `6-shot` high-res grid via `read_file`.
+   - Always preserve the untouched `V1` original and create `V2-BGM.mp4` losslessly (`-c:v copy` zero video re-encoding + `0.26s` end fade-out + `-movflags +faststart`), followed by a second `-xerror` + `volumedetect` pass. Always label outputs honestly as **`AI draft pending review — not for direct sales use`** and **`Commercial music license unverified`**.
+3. **Non-Destructive Scoped Archiving (Lark / Google Drive / Video Hub)**:
+   - Sync only to the platforms explicitly requested for that batch. When archiving into Lark `「TIKTOK 视频」`, dynamically scan next empty rows across tabs, respect the `PRODUCT` `C=BACKGROUND` column offset, never overwrite existing historical renders (use `E`/`H` for secondary V1s and non-destructively append new V2 rich-text links into `F`/`I`), embed all opening & reference images, extend filters, and run 100% readback assertions.

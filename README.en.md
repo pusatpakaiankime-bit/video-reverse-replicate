@@ -1,4 +1,4 @@
-# 🎬 `video-reverse-replicate` (`v1.7.0`) — Frame-Accurate Viral Video Reverse & Zero-Glitch Replication Skill
+# 🎬 `video-reverse-replicate` (`v1.8.0`) — Frame-Accurate Viral Video Reverse & Zero-Glitch Replication Skill
 
 <p align="center">
   <a href="./README.zh-CN.md">简体中文</a> ｜ <b>English</b> ｜ <a href="./README.md">Bilingual Home (中英双语)</a> ｜ <a href="./docs/tutorial.en.md">📖 Illustrated Tutorial</a>
@@ -6,11 +6,21 @@
 
 ![Visual Showcase Banner](./assets/visual_showcase_comparison.jpg)
 
-**`video-reverse-replicate` (`v1.7.0`)** is a global AI skill for **Google Antigravity**, engineered for **Seedance 2.5 (Dreamina)**, **ReelSmart (`HappyWan` / `Seedance 2.5`)**, and **Google Flow / `Google Omni 1.2 Flash`** native 15-second single-pass generation.
+**`video-reverse-replicate` (`v1.8.0`)** is a global AI skill for **Google Antigravity**, engineered for **Seedance 2.5 (Dreamina)**, **ReelSmart (`HappyWan` / `Seedance 2.5`)**, and **Google Flow / `Google Omni 1.2 Flash`** native 15-second single-pass generation—now with **11 viral presets**, **4 clean `1080×1920` plates**, **lossless original-BGM muxing**, and **non-destructive Lark archiving**.
 
 ---
 
-## ✨ New in `v1.7`: 9 Flagship Presets (`Template 9` Sheer-Curtain Studio · Hanger Hook + Spin-to-Transform 3-Looks / 3-Colorways)
+## 🔥 New in `v1.8`: 11 Flagship Presets (`Template 10` Fluted-Cabinet Studio + 4th Plate & `Template 11` `1 Item 3 Ways`) + Lossless BGM & Archiving Loop
+
+![Templates 10 & 11 5-Panel Real Output Showcase](./assets/templates_10_11_fluted_studio_and_1item3ways.jpg)
+
+- **`Template 10` (`模版10` / `格栅柜对镜` — `v1.8` NEW)**: Minimalist Monochrome Fluted-Cabinet Studio `A→B→A` coaxial mirror-selfie Fit Check (`13s`, 3 cuts, zero back turns) bundled with the **4th text-free studio plate** [`resources/fluted_cabinet_studio_bg_1080x1920.png`](./resources/fluted_cabinet_studio_bg_1080x1920.png). Includes **`10A` 3-Action Tote-Bag Batch Matrix**, **`10B` Strap-Adjust → `1.22×` Fabric Macro → Hijab/Hair Touch**, and **`10C` Minimal Sway**—field-tested at 720P 13s on both long-hair and hijabi models! ([Case 9](./examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md))
+- **`Template 11` (`模版11` / `一品三搭` — `v1.8` NEW)**: Warm Ribbed-Wall Centered-Rack Studio **`0–1s` 3-Look Flash Teaser + `How to Style / 1 Item 3 Ways` + 3× Headless Bottoms/Waistband Close-Ups** (`13s/15s`, 10–12 cuts), field-tested on loose straight-cut corduroy trousers. ([Case 9](./examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md))
+- **Lossless Original-Audio Muxing (`V1 + V2 BGM`) & Hardened Automation**: Adds strict `ffmpeg -xerror` + eyes-open opening-frame auditing, `-c:v copy` lossless original-music muxing (`0.26s` end fade-out), ReelSmart pre-submit lane/margin-guard checks + `3MB` chunked video downloads, and non-destructive Lark multi-version archiving.
+
+---
+
+## ✨ Flagship `v1.7`: `Template 9` Sheer-Curtain Studio · Hanger Hook + Spin-to-Transform 3-Looks / 3-Colorways
 
 ![Template 9 8-Frame Storyboard Showcase](./assets/template9_spin_transform_3looks_storyboard.jpg)
 
@@ -62,7 +72,7 @@
 ```powershell
 # Windows PowerShell (Fresh Install)
 git clone https://github.com/pusatpakaiankime-bit/video-reverse-replicate.git "$HOME\.gemini\config\skills\video-reverse-replicate"
-# Upgrade existing install to v1.7.0
+# Upgrade existing install to v1.8.0
 git -C "$HOME\.gemini\config\skills\video-reverse-replicate" pull
 ```
 

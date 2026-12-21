@@ -1,4 +1,4 @@
-# 🎬 `video-reverse-replicate` (`v1.7.0`)
+# 🎬 `video-reverse-replicate` (`v1.8.0`)
 ### 爆款视频帧级反推与任意产品/模特零翻车复刻 Skill ｜ Frame-Accurate Viral Video Reverse & Zero-Glitch Product/Model Replication Skill
 
 <p align="center">
@@ -9,25 +9,35 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v1.7.0-FF6D00?style=flat-square" alt="v1.7.0" />
+  <img src="https://img.shields.io/badge/Version-v1.8.0-FF6D00?style=flat-square" alt="v1.8.0" />
   <img src="https://img.shields.io/badge/Antigravity-Global_Skill-4285F4?style=flat-square" alt="Antigravity Skill" />
   <img src="https://img.shields.io/badge/Models-Seedance_2.5_%7C_HappyWan_%7C_Flow_Omni_1.2_Flash-FF4B4B?style=flat-square" alt="Seedance 2.5, HappyWan & Flow Omni 1.2 Flash" />
   <img src="https://img.shields.io/badge/Precision-0.03s_~_0.10s_FFmpeg_Grid-00C853?style=flat-square" alt="0.03s Frame Accuracy" />
-  <img src="https://img.shields.io/badge/Presets-9_Viral_Templates_+_3_1080P_Plates-7C4DFF?style=flat-square" alt="9 Presets" />
+  <img src="https://img.shields.io/badge/Presets-11_Viral_Templates_+_4_1080P_Plates-7C4DFF?style=flat-square" alt="11 Presets" />
 </p>
 
 ![Visual Showcase Comparison](./assets/visual_showcase_comparison.jpg)
 
 ---
 
-## 🌟 项目简介 / Overview (`v1.7.0` — 9 Flagship Presets, Spin-to-Transform 3-Looks & `#0` Zero-Mutation Edition)
+## 🌟 项目简介 / Overview (`v1.8.0` — 11 Flagship Presets, 4 Studio/Street Plates, Lossless Original-BGM Muxing & Lark Archiving Edition)
 
-- **🇨🇳 中文**：`video-reverse-replicate` (`v1.7.0`) 是面向 **Google Antigravity** 的全局视频反推与零翻车电商穿搭复刻技能，深度适配 **即梦 Seedance 2.5**、**ReelSmart (`HappyWan` / `Seedance 2.5`)** 以及 **Google Flow / `Google Omni 1.2 Flash`** 单次 15 秒纯正向直出。支持**三输入源**：① 参考视频 `0.03s~0.10s` 百格逐帧拉片、② 现成提示词跨类诊断改写、③ **免视频直调 9 大内置爆款模版库（`模版1` ~ `模版9` + 3 张专属 `1080×1920` 空镜底座）**。`v1.7.0` 新增 **`模版9`（极简米白纱帘穿搭工作室 · 挂衣怼镜开场 + 一款三穿/一衣三色原地转身秒换装 + 全景/七分景/特写高频卡点 Pose 秀，`15s` / 12 镜）**，自动按上传件数路由「单品一裙/一衣三穿」或「同款 2～3 色秒换装」，并全程严格执行 **`#0` 零改款铁律**。
-- **🇬🇧 English**: `video-reverse-replicate` (`v1.7.0`) is a global **Google Antigravity** skill engineered for **Seedance 2.5 (Dreamina)**, **ReelSmart (`HappyWan` / `Seedance 2.5`)**, and **Google Flow / `Google Omni 1.2 Flash`** native 15-second single-pass generation. Featuring **9 zero-video built-in viral presets** (`Template 1`–`Template 9` + 3 clean `1080×1920` plates), **`v1.7.0`** adds **`Template 9` (Sheer-Curtain Minimalist Studio · Hanger Close-Up Hook + Spin-to-Transform 3-Looks / 3-Colorways Multi-Framing Beat Show, `15s` / 12 cuts)** with dual-mode auto-routing (**1-SKU styled 3 ways ↔ 1-style 3 colorways**) under the field-tested **#0 Supreme Zero-Mutation Fidelity Law**.
+- **🇨🇳 中文**：`video-reverse-replicate` (`v1.8.0`) 是面向 **Google Antigravity** 的全局视频反推与零翻车电商穿搭复刻技能，深度适配 **即梦 Seedance 2.5**、**ReelSmart (`HappyWan` / `Seedance 2.5`)** 以及 **Google Flow / `Google Omni 1.2 Flash`** 单次 15 秒纯正向直出。支持**三输入源**：① 参考视频 `0.03s~0.10s` 百格逐帧拉片、② 现成提示词跨类诊断改写、③ **免视频直调 11 大内置爆款模版库（`模版1` ~ `模版11` + 4 张专属 `1080×1920` 空镜底座）**。`v1.8.0` 重磅新增 **`模版10`（极简黑白格栅柜工作室 · `A→B→A` 对镜自拍 Fit Check 3 动作防同质化变体 + 第 4 张无字空镜底座 `fluted_cabinet_studio_bg_1080x1920.png`）** 与 **`模版11`（暖米灰挂衣架 `0–1s` 三连闪现剧透 + `How to Style / 1 Item 3 Ways` 一品三搭 + 3 次无头下装特写）**，并固化 **对标原装音乐无损合成（`V1`+`V2 BGM`）**、**ReelSmart 线路/分片下载防坑**与 **Lark 非破坏性多版本归档闭环**。
+- **🇬🇧 English**: `video-reverse-replicate` (`v1.8.0`) is a global **Google Antigravity** skill engineered for **Seedance 2.5 (Dreamina)**, **ReelSmart (`HappyWan` / `Seedance 2.5`)**, and **Google Flow / `Google Omni 1.2 Flash`** native 15-second single-pass generation. Featuring **11 zero-video built-in viral presets** (`Template 1`–`Template 11` + 4 clean `1080×1920` plates), **`v1.8.0`** adds **`Template 10` (Minimalist Monochrome Fluted-Cabinet Studio · `A→B→A` Mirror-Selfie Fit Check with 3 Anti-Repetition Action Variants + 4th text-free studio plate)** and **`Template 11` (`0–1s` 3-Look Flash Teaser + `How to Style / 1 Item 3 Ways` + 3× Headless Bottoms Macro)**, plus **lossless original-music muxing (`V1 + V2 BGM`)**, ReelSmart lane/chunked-download guardrails, and non-destructive Lark archiving.
 
 ---
 
-## ✨ `v1.7` 重磅新增：`模版9`（极简米白纱帘工作室 · 挂衣怼镜 + 一款三穿 / 一衣三色转身秒换装）
+## 🔥 `v1.8` 重磅新增：`模版10`（极简黑白格栅柜工作室 3 动作变体 + 第 4 张无字空镜）& `模版11`（一裤三穿）+ 无损原声配乐闭环
+
+![Templates 10 & 11 5-Panel Real Output Showcase](./assets/templates_10_11_fluted_studio_and_1item3ways.jpg)
+
+> 📄 **查看 `模版10` & `模版11` 完整实战（含 720P 13s 华夫格长发托特包 `1342–1344`、头巾肩带版 `1340–1341`、灯芯绒一裤三穿 `1324–1326` 及无损原声配乐命令）(`Case 9`)**：
+> 👉 [**`examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md`**](./examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md)
+> 🖼️ **第 4 张内置无字空镜底座（`@图片3`）**：[**`resources/fluted_cabinet_studio_bg_1080x1920.png`**](./resources/fluted_cabinet_studio_bg_1080x1920.png)
+
+---
+
+## ✨ `v1.7` 王牌：`模版9`（极简米白纱帘工作室 · 挂衣怼镜 + 一款三穿 / 一衣三色转身秒换装）
 
 ![Template 9 8-Frame Storyboard Showcase](./assets/template9_spin_transform_3looks_storyboard.jpg)
 
@@ -58,10 +68,11 @@
 
 ![Templates 4 & 5 0.1s Frame Grids and Clean Street Plates](./assets/templates_4_5_outdoor_street_showcase.jpg)
 
-> 🖼️ **3 张仓库内置专属 `1080×1920` 零文字、零路人空镜背景底座（直接作为 `@图3` / `@Image3` 锁死光位与空间）**：
+> 🖼️ **4 张仓库内置专属 `1080×1920` 零文字、零路人空镜背景底座（直接作为 `@图3` / `@Image3` 锁死光位与空间）**：
 > - 🪞 **`模版3` 极简黑白买手客厅空镜**：[**`resources/studio_mirror_bg_1080x1920.png`**](./resources/studio_mirror_bg_1080x1920.png) ｜ [实战案例 4](./examples/case4_template3_mirror_selfie_matrix.md)
-> - 🏛️ **`模版4` 欧式古典砂岩街景空镜（`v1.4` 新增）**：[**`resources/european_street_bg_1080x1920.png`**](./resources/european_street_bg_1080x1920.png) ｜ [实战案例 5](./examples/case5_outdoor_street_templates_4_and_5.md)
-> - 🌇 **`模版5` 落日梧桐老街金色逆光空镜（`v1.4` 新增）**：[**`resources/sunset_sycamore_street_bg_1080x1920.png`**](./resources/sunset_sycamore_street_bg_1080x1920.png) ｜ [实战案例 5](./examples/case5_outdoor_street_templates_4_and_5.md)
+> - 🏛️ **`模版4` 欧式古典砂岩街景空镜**：[**`resources/european_street_bg_1080x1920.png`**](./resources/european_street_bg_1080x1920.png) ｜ [实战案例 5](./examples/case5_outdoor_street_templates_4_and_5.md)
+> - 🌇 **`模版5` 落日梧桐老街金色逆光空镜**：[**`resources/sunset_sycamore_street_bg_1080x1920.png`**](./resources/sunset_sycamore_street_bg_1080x1920.png) ｜ [实战案例 5](./examples/case5_outdoor_street_templates_4_and_5.md)
+> - 🖤 **`模版10` 极简黑白格栅柜工作室空镜（`v1.8` 新增）**：[**`resources/fluted_cabinet_studio_bg_1080x1920.png`**](./resources/fluted_cabinet_studio_bg_1080x1920.png) ｜ [实战案例 9](./examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md)
 
 ### ⏱️ `6s–30s+` 抽屉式弹性时长伸缩矩阵（绝不硬拉慢放注水！）/ `6s–30s+` Modular Elastic Duration Matrix
 
@@ -79,7 +90,7 @@
 
 ---
 
-## 🎥 内置原视频与 8 套双语实战案例 / Included Reference Video & 8 Worked Cases
+## 🎥 内置原视频与 9 套双语实战案例 / Included Reference Video & 9 Worked Cases
 
 > 🎬 **仓库内置完整参考原视频 / Full Reference Video (`.mp4`)**: [**`examples/demo_video/reference_video.mp4`**](./examples/demo_video/reference_video.mp4) (`9:16`, `30 fps`, `20.30s`)
 
@@ -93,6 +104,7 @@
 - 📄 [**Case 6 (`模版6` · `v1.5`)：居家 `15s` 一镜到底 `0 切镜` 俏皮试穿 + 四视图单图/分开传图自适应 + `Flow / Omni 1.2 Flash` 15s 直出**](./examples/case6_template6_onetake_and_omniflash.md)
 - 📄 [**Case 7 (`模版7` & `模版8` · `v1.6`)：中古胡桃木双机位俯拍对镜 & 极简黑白三脚架冷飒客厅（含 `#0` 松紧弯刀裤零改款排坑实录）**](./examples/case7_templates_7_and_8_dual_angle_and_tripod.md)
 - 📄 [**Case 8 (`模版9` · `v1.7`)：极简米白纱帘工作室挂衣怼镜 + 奶茶大象灰鱼尾长裙「一裙三穿转身秒换装」双平台实战**](./examples/case8_template9_spin_transform_3looks.md)
+- 📄 [**Case 9 (`模版10` & `模版11` · `v1.8`)：极简黑白格栅柜工作室 3 动作变体（华夫格长发/头巾双实测）+ 居中挂衣架「一裤三穿」+ 原装音乐无损合成实战**](./examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md)
 
 ---
 
@@ -103,7 +115,7 @@
 - **macOS (Homebrew)**: `brew install ffmpeg`
 - **Ubuntu / Debian**: `sudo apt update && sudo apt install -y ffmpeg`
 
-### 2. 全新安装或升级至 `v1.7.0` / Install or Update to `v1.7.0`
+### 2. 全新安装或升级至 `v1.8.0` / Install or Update to `v1.8.0`
 - **Windows (PowerShell)**:
   ```powershell
   # 全新安装 / Fresh install:
