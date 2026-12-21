@@ -1,8 +1,8 @@
-# Illustrated Step-by-Step Tutorial (English Edition) — `video-reverse-replicate` (`v1.8.0`)
+# Illustrated Step-by-Step Tutorial (English Edition) — `video-reverse-replicate` (`v1.9.0`)
 
-> [🇨🇳 阅读中文版图文教程](./tutorial.zh-CN.md) ｜ [🏠 Back to Bilingual Home](../README.md) ｜ [📖 11 Built-in Preset Templates](../references/preset_templates.en.md)
+> [🇨🇳 阅读中文版图文教程](./tutorial.zh-CN.md) ｜ [🏠 Back to Bilingual Home](../README.md) ｜ [📖 12 Built-in Preset Templates](../references/preset_templates.en.md)
 
-This guide walks you end-to-end from **one-click installation ➡️ dropping in any viral video/link or invoking any of the 11 built-in presets with your SKU/model/plate images ➡️ generating on Dreamina Seedance 2.5, ReelSmart (`HappyWan`), or Google Flow (`Omni 1.2 Flash`) ➡️ frame-level QA + lossless original-music muxing ➡️ non-destructive Lark archiving**.
+This guide walks you end-to-end from **one-click installation ➡️ dropping in any viral video/link or invoking any of the 12 built-in presets (including zero-model `Template 12`) with your SKU/model/plate images ➡️ generating on Dreamina Seedance 2.5, ReelSmart (`HappyWan`), or Google Flow (`Omni 1.2 Flash`) ➡️ frame-level QA + lossless original-music muxing ➡️ non-destructive Lark archiving**.
 
 ![End-to-End Visual Showcase](../assets/visual_showcase_comparison.jpg)
 
@@ -10,7 +10,7 @@ This guide walks you end-to-end from **one-click installation ➡️ dropping in
 
 ## Table of Contents
 1. [Prerequisites & One-Click Installation / Upgrade](#1-prerequisites--one-click-installation--upgrade)
-2. [Complete Command & Prompt Cheat Sheet (`Template 1`–`Template 11`)](#2-complete-command--prompt-cheat-sheet-template-1template-11)
+2. [Complete Command & Prompt Cheat Sheet (`Template 1`–`Template 12`)](#2-complete-command--prompt-cheat-sheet-template-1template-12)
 3. [Under the Hood: Frame-Level Cut Detection & `4fps` / `10fps` Storyboards](#3-under-the-hood-frame-level-cut-detection--4fps--10fps-storyboards)
 4. [`#0` Zero-Mutation Fidelity, Physical Calibration & Bidirectional Buyer Styling](#4-0-zero-mutation-fidelity-physical-calibration--bidirectional-buyer-styling)
 5. [`6s–30s+` Modular Drawer Elastic Duration Engine (Zero Slow-Motion Padding)](#5-6s30s-modular-drawer-elastic-duration-engine-zero-slow-motion-padding)
@@ -32,14 +32,14 @@ If not installed:
 - **macOS (Homebrew)**: `brew install ffmpeg`
 - **Ubuntu / Debian**: `sudo apt update && sudo apt install -y ffmpeg`
 
-### 1.2 Install or Upgrade `video-reverse-replicate` to `v1.8.0`
+### 1.2 Install or Upgrade `video-reverse-replicate` to `v1.9.0`
 
 #### Option A: Direct 1-Line `git clone` / `git pull` (Recommended)
 - **Windows (PowerShell)**:
   ```powershell
   # Fresh install
   git clone https://github.com/pusatpakaiankime-bit/video-reverse-replicate.git "$HOME\.gemini\config\skills\video-reverse-replicate"
-  # Upgrade existing install to v1.8.0
+  # Upgrade existing install to v1.9.0
   git -C "$HOME\.gemini\config\skills\video-reverse-replicate" pull
   ```
 - **macOS / Linux (Bash/Zsh)**:
@@ -67,7 +67,7 @@ Once installed, **open any new Antigravity conversation** and invoke `/video-rev
 
 ---
 
-## 2. Complete Command & Prompt Cheat Sheet (`Template 1`–`Template 11`)
+## 2. Complete Command & Prompt Cheat Sheet (`Template 1`–`Template 12`)
 
 Trigger the skill explicitly via **`/video-reverse-replicate`** or via natural-language prompts alongside your attachments:
 
@@ -78,9 +78,10 @@ Trigger the skill explicitly via **`/video-reverse-replicate`** or via natural-l
 | **③ Adapt Existing AI Video Prompt** | `Product (@Image1)` + `Model (@Image2)` (no video needed) | `[Paste existing prompt] Adapt this prompt to my uploaded product and model` | Fixes Top↔Bottom framing blind spots, strips old model traits, outputs clean single-box prompts ([Case 3](../examples/case3_boutique_mocha_trousers.md)) |
 | **④ Zero-Video Built-in `Template 1`–`Template 9`** | `Product (@Image1) + Model (@Image2)` **or** `Pre-Dressed 4-View Sheet (@Image1)` (optional plate `@Image3` for `Template 3–5`) | `Use Template 3` / `Use Template 6` / `Use Template 7` / `Use Template 9` (optionally add `15s` / `for Flow Omni 1.2 Flash`) | Invokes 9 field-tested viral blueprints (home inspection, boutique walk, studio mirror, European & golden-hour street, `15s` one-take, walnut dual-POV, hands-free tripod room, sheer-curtain spin-to-transform) |
 | **⑤ Zero-Video `Template 10` Fluted-Cabinet Studio (`v1.8` NEW)** | `Hero Top (@Image1)` + `Long-Hair or Hijabi Model (@Image2)` + `fluted_cabinet_studio_bg_1080x1920.png (@Image3)` | `Use Template 10, generate 3 colorways at 13s with varied actions and chic bottoms` | Locks the 4th text-free monochrome fluted-cabinet plate, assigns distinct paired trousers & `10A` anti-repetition micro-actions per colorway, zero back turns, works for both hijabi & non-hijabi models ([Case 9](../examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md)) |
-| **⑥ Zero-Video `Template 11` `1 Item 3 Ways` (`v1.8` NEW)** | `Hero Bottoms (@Image1)` + `Model (@Image2)` | `Use Template 11 (1 Item 3 Ways) at 13s HappyWan 720P` | `0–1s` 3-look rapid flash teaser + 3 distinct layered outfits + 3× headless bottoms/waistband close-ups + safe `75°` side pocket look-back ([Case 9](../examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md)) |
-| **⑦ Full End-to-End: ReelSmart + Original Music + Lark (`v1.8` NEW)** | TikTok URL + target Lark `PRODUCT` rows (e.g. `Rows 31, 32, 33`) | `Pull Rows 31-33 product, model & background from Lark, generate 3 varied-action 13s HappyWan 720P videos, mux original music, and archive back to Lark` | Pulls Lark images → writes 3 varied prompts → submits & downloads via `ego-browser` → audits frames → losslessly muxes original audio (keeping V1 + V2 BGM) → archives cleanly across all 4 Lark tabs |
-| **⑧ Batch Folder Reverse (`./refs/`)** | Place videos in workspace `./refs/` | `/video-reverse-replicate Batch reverse all videos in ./refs/ and generate tasks.md` | Saves per-video breakdowns under `./reverse/[video_name]/`, generates `tasks.md`, and halts for cost approval |
+| **⑥ Zero-Video `Template 11` `1 Item 3 Ways`** | `Hero Bottoms (@Image1)` + `Model (@Image2)` | `Use Template 11 (1 Item 3 Ways) at 13s HappyWan 720P` | `0–1s` 3-look rapid flash teaser + 3 distinct layered outfits + 3× headless bottoms/waistband close-ups + safe `75°` side pocket look-back ([Case 9](../examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md)) |
+| **⑦ Zero-Model `Template 12` Raw-Material Morph Ad (`v1.9` NEW)** | **Single `Product Photo (@Image1)` only** (no model needed!) | `Use Template 12, fabric is waffle knit, generate HappyWan 9:16 15s 720P` (or `with Ram opening`) | Auto-routes raw origin (cotton boll / ram / cocoon) → bobbins → fabric & pattern panels → garment assembly + texture ripple/lining showcase → fold & unbranded garment bag; auto-calibrates tabletop contrast for dark SKUs ([Case 10](../examples/case10_template12_raw_material_morph_ad.md)) |
+| **⑧ Full End-to-End: ReelSmart + Original Music + Lark** | TikTok URL + target Lark `PRODUCT` rows (e.g. `Rows 31, 32, 33`) | `Pull Rows 31-33 product, model & background from Lark, generate 3 varied-action 13s HappyWan 720P videos, mux original music, and archive back to Lark` | Pulls Lark images → writes 3 varied prompts → submits & downloads via `ego-browser` → audits frames → losslessly muxes original audio (keeping V1 + V2 BGM) → archives cleanly across all 4 Lark tabs |
+| **⑨ Batch Folder Reverse (`./refs/`)** | Place videos in workspace `./refs/` | `/video-reverse-replicate Batch reverse all videos in ./refs/ and generate tasks.md` | Saves per-video breakdowns under `./reverse/[video_name]/`, generates `tasks.md`, and halts for cost approval |
 
 ---
 

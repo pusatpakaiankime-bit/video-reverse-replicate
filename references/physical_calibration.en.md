@@ -1,6 +1,6 @@
-# Cross-Category Physical Calibration, Zero-Mutation Fidelity, Anti-Glitch Guardrails, Multi-Model Syntax & Post-Production Archiving Manual (`v1.8`)
+# Cross-Category Physical Calibration, Zero-Mutation Fidelity, Anti-Glitch Guardrails, Multi-Model Syntax & Post-Production Archiving Manual (`v1.9`)
 
-When replacing products/models across reference videos, existing prompts, or the **11 built-in templates** (`@Image1` product, `@Image2` model, optional `@Image3` clean background plate), strictly enforce the **#0 Supreme Zero-Mutation Fidelity Law** and rules below.
+When replacing products/models across reference videos, existing prompts, or the **12 built-in templates** (`@Image1` product, `@Image2` model, optional `@Image3` clean background plate—or product-only `@Image1` for `Template 12`), strictly enforce the **#0 Supreme Zero-Mutation Fidelity Law** and rules below.
 
 ---
 
@@ -52,6 +52,9 @@ When replacing products/models across reference videos, existing prompts, or the
 - **Specialty Fabric & Silhouette Locks (`v1.8` NEW)**:
   - **Color-Block Waffle Knit Long-Sleeve Tops**: Lock 3D square waffle-knit texture (`Waffle Knit`), curved chest-to-upper-sleeve color-block seam, ribbed crew-neck, and **untucked loose hem draping cleanly over upper hips**; highlight the waffle texture cleanly in Template 10's `1.18×–1.22×` coaxial B-shot close-up. When batching multiple colorways in the same studio plate, vary both paired bottoms (e.g., matte black pleated wide trousers / cool smoke-grey wide trousers / creamy ivory wide trousers) and micro-actions so outputs never look copy-pasted.
   - **Corduroy Straight-Cut Loose-Fit Pants**: Lock fine vertical corduroy wales, full-circumference multi-stitch elastic high waist, front cream flat cotton drawstring bow, side slant pockets, and straight puddle hem covering shoes (**strictly forbidding tapered jogger cuffs or exposed ankles**), always paired with tucked or waist-cropped tops exposing the drawstring waistband cleanly.
+  - **Zero-Model Origin-to-Garment Morph Ads (`Template 12`, `v1.9` NEW)**:
+    - **Contrast-Adaptive Tabletop Rule**: Light-colored SKUs keep the warm deep-brown studio surface; dark/jet-black/midnight-navy SKUs (such as ice-blue & jet-black waffle tops) **must auto-switch to a soft warm light-greige matte tabletop** so dark outlines and 3D waffle micro-grids remain crisp.
+    - **Garment-Closure & Unbranded Bag Rule**: Never paste coat lapel/satin-lining/button reveals onto pullover crewneck tops—replace with ribbed crewneck shaping + a fluid fabric ripple fold magnifying tactile 3D waffle elasticity. Default the finale garment bag to a clean unbranded matte face unless the user specifies exact brand text, and explicitly strip multi-view product headers & circular zoom bubbles from `@Image1`.
 
 ---
 

@@ -1,4 +1,4 @@
-# 🎬 `video-reverse-replicate` (`v1.8.0`) — Frame-Accurate Viral Video Reverse & Zero-Glitch Replication Skill
+# 🎬 `video-reverse-replicate` (`v1.9.0`) — Frame-Accurate Viral Video Reverse & Zero-Glitch Replication Skill
 
 <p align="center">
   <a href="./README.zh-CN.md">简体中文</a> ｜ <b>English</b> ｜ <a href="./README.md">Bilingual Home (中英双语)</a> ｜ <a href="./docs/tutorial.en.md">📖 Illustrated Tutorial</a>
@@ -6,11 +6,19 @@
 
 ![Visual Showcase Banner](./assets/visual_showcase_comparison.jpg)
 
-**`video-reverse-replicate` (`v1.8.0`)** is a global AI skill for **Google Antigravity**, engineered for **Seedance 2.5 (Dreamina)**, **ReelSmart (`HappyWan` / `Seedance 2.5`)**, and **Google Flow / `Google Omni 1.2 Flash`** native 15-second single-pass generation—now with **11 viral presets**, **4 clean `1080×1920` plates**, **lossless original-BGM muxing**, and **non-destructive Lark archiving**.
+**`video-reverse-replicate` (`v1.9.0`)** is a global AI skill for **Google Antigravity**, engineered for **Seedance 2.5 (Dreamina)**, **ReelSmart (`HappyWan` / `Seedance 2.5`)**, and **Google Flow / `Google Omni 1.2 Flash`** native 15-second single-pass generation—now with **12 viral presets** (including our first **Zero-Model Raw-Material Morph Ad `Template 12`**), **4 clean `1080×1920` plates**, **lossless original-BGM muxing**, and **non-destructive Lark archiving**.
 
 ---
 
-## 🔥 New in `v1.8`: 11 Flagship Presets (`Template 10` Fluted-Cabinet Studio + 4th Plate & `Template 11` `1 Item 3 Ways`) + Demo Videos & Bilingual Tutorials
+## 🧶 New in `v1.9`: `Template 12` Zero-Model Luxury Product Morph Ad (Raw-Material-to-Garment `15s` One-Take · 4 Material Routes)
+
+![Template 12 8-Stage Raw Material Morphing Storyboard](./assets/template12_raw_material_morph_storyboard.jpg)
+
+- **`Template 12` (`模版12` / `原材溯源形变` — `v1.9` NEW)**: The library's **first zero-model, single-SKU (`@Image1`) commercial brand ad** (`15s`, unbroken `0-cut` 7-stage physical morph). Distilled from the viral XHS "Sheep-to-Coat" AI ad and upgraded with **4 material-aware origin routes**—**`12A` Cotton/Waffle Knit** (*cotton boll bloom → dual-tone bobbins → 3D waffle weave & fluid ripple fold*), **`12B` Wool Ram-to-Coat** (*plus optional viral ram-opening swap*), **`12C` Denim/Corduroy Bottoms**, and **`12D` Silk/Satin**—plus **contrast-adaptive matte tabletops** (auto-switching dark/black garments to light-greige to keep outlines razor sharp) and multi-view collage stripping! ([Case 10](./examples/case10_template12_raw_material_morph_ad.md))
+
+---
+
+## 🔥 Flagship `v1.8`: `Template 10` Fluted-Cabinet Studio + 4th Plate & `Template 11` `1 Item 3 Ways` + Demo Videos & Bilingual Tutorials
 
 ![Templates 10 & 11 5-Panel Real Output Showcase](./assets/templates_10_11_fluted_studio_and_1item3ways.jpg)
 
@@ -76,7 +84,7 @@
 ```powershell
 # Windows PowerShell (Fresh Install)
 git clone https://github.com/pusatpakaiankime-bit/video-reverse-replicate.git "$HOME\.gemini\config\skills\video-reverse-replicate"
-# Upgrade existing install to v1.8.0
+# Upgrade existing install to v1.9.0
 git -C "$HOME\.gemini\config\skills\video-reverse-replicate" pull
 ```
 

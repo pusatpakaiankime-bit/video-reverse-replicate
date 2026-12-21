@@ -1,8 +1,8 @@
-# 保姆级图文实操教程（中文版）— `video-reverse-replicate` (`v1.8.0`)
+# 保姆级图文实操教程（中文版）— `video-reverse-replicate` (`v1.9.0`)
 
-> [🇬🇧 Read English Tutorial](./tutorial.en.md) ｜ [🏠 返回双语主页](../README.md) ｜ [📖 11 大内置模版库](../references/preset_templates.md)
+> [🇬🇧 Read English Tutorial](./tutorial.en.md) ｜ [🏠 返回双语主页](../README.md) ｜ [📖 12 大内置模版库](../references/preset_templates.md)
 
-本教程将手把手带你完成从 **环境安装 ➡️ 扔入爆款视频 / 免视频直调 11 大模版 + 自家商品/模特/空镜图 ➡️ 适配即梦 Seedance 2.5 / ReelSmart (`HappyWan`) / Google Flow (`Omni 1.2 Flash`) 出片 ➡️ 逐帧质检 + 无损合成对标原装音乐 ➡️ Lark 多端归档** 的完整工作流。
+本教程将手把手带你完成从 **环境安装 ➡️ 扔入爆款视频 / 免视频直调 12 大模版（含免模特单图直出 `模版12`）+ 自家商品/模特/空镜图 ➡️ 适配即梦 Seedance 2.5 / ReelSmart (`HappyWan`) / Google Flow (`Omni 1.2 Flash`) 出片 ➡️ 逐帧质检 + 无损合成对标原装音乐 ➡️ Lark 多端归档** 的完整工作流。
 
 ![全流程视觉对照](../assets/visual_showcase_comparison.jpg)
 
@@ -10,7 +10,7 @@
 
 ## 目录
 1. [前置准备与一键安装 / 升级](#1-前置准备与一键安装--升级)
-2. [全部触发指令与调用口令速查表（`模版1`～`模版11`）](#2-全部触发指令与调用口令速查表模版1模版11)
+2. [全部触发指令与调用口令速查表（`模版1`～`模版12`）](#2-全部触发指令与调用口令速查表模版1模版12)
 3. [底层原理：帧级硬切检测与 `4fps` / `10fps` 视觉拉片](#3-底层原理帧级硬切检测与-4fps--10fps-视觉拉片)
 4. [`#0` 零改款铁律、物理校准与双向买手级潮流配装](#4-0-零改款铁律物理校准与双向买手级潮流配装)
 5. [`6s–30s+` 抽屉式弹性时长引擎（绝不慢放注水）](#5-6s30s-抽屉式弹性时长引擎绝不慢放注水)
@@ -32,14 +32,14 @@ ffmpeg -version
 - **macOS（Homebrew）**：`brew install ffmpeg`
 - **Ubuntu / Debian**：`sudo apt update && sudo apt install -y ffmpeg`
 
-### 1.2 安装或升级 `video-reverse-replicate` 全局技能至 `v1.8.0`
+### 1.2 安装或升级 `video-reverse-replicate` 全局技能至 `v1.9.0`
 
 #### 方式一：一行 `git clone` / `git pull`（推荐）
 - **Windows (PowerShell)**：
   ```powershell
   # 全新安装
   git clone https://github.com/pusatpakaiankime-bit/video-reverse-replicate.git "$HOME\.gemini\config\skills\video-reverse-replicate"
-  # 已有旧版一键升级至 v1.8.0
+  # 已有旧版一键升级至 v1.9.0
   git -C "$HOME\.gemini\config\skills\video-reverse-replicate" pull
   ```
 - **macOS / Linux (Bash/Zsh)**：
@@ -67,7 +67,7 @@ bash ./install.sh
 
 ---
 
-## 2. 全部触发指令与调用口令速查表（`模版1`～`模版11`）
+## 2. 全部触发指令与调用口令速查表（`模版1`～`模版12`）
 
 你可以用斜杠命令 **`/video-reverse-replicate`** 显式点名调用，也可以直接拖入视频/链接/图片用自然语言触发：
 
@@ -78,9 +78,10 @@ bash ./install.sh
 | **③ 现成提示词跨类改款** | `产品(@图1)` + `模特(@图2)`（无需原视频） | `[粘贴别人提示词] 把这个提示词换成我的产品和模特` | 诊断并修复上下装景别盲区、洗净旧模特特征，输出纯物理单框提示词（[案例 3](../examples/case3_boutique_mocha_trousers.md)） |
 | **④ 免视频直调 `模版1`～`模版9`** | `产品(@图1)+模特(@图2)` **或** `四视图单图(@图1)`（`模版3~5` 可加空镜 `@图3`） | `用模版3` / `用模版6` / `用模版7` / `用模版9`（可附 `15秒`、`给 Flow Omni 1.2 Flash 用`） | 直调居家拆细节、女装店出街、极简客厅、欧式街拍、落日梧桐、居家一镜到底、中古胡桃木双机位、三脚架冷飒客厅、纱帘转身秒换装 |
 | **⑤ 免视频直调 `模版10` 格栅柜对镜（`v1.8` 新增）** | `上装/单品(@图片1)` + `长发或头巾模特(@图片2)` + `fluted_cabinet_studio_bg_1080x1920.png (@图片3)` | `用模版10，生成 3 个色号 13 秒，带点不同动作，搭配下装要时尚` | 锁定第 4 张无字黑白格栅柜空镜，自动分配 `10A` 3 套防同质化动作与不同色系阔腿裤，全程 0 转背、头巾/长发通吃（[案例 9](../examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md)） |
-| **⑥ 免视频直调 `模版11` 一品三搭（`v1.8` 新增）** | `下装(@图片1)` + `模特(@图片2)` | `用模版11（一裤三穿），做 13 秒 HappyWan 720P` | `0–1s` 三连爆闪剧透钩子 + 3 套不同风格叠穿 + 3 次无头裤型/腰头大特写，`75°` 侧身回眸防转背穿帮（[案例 9](../examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md)） |
-| **⑦ 全自动 ReelSmart 生片 + 原装音乐 + 传 Lark（`v1.8` 新增）** | TikTok 链接 + 指定 Lark `PRODUCT` 行号（如 `第31,32,33行`） | `去 Lark 提取第 31,32,33 产品/模特/背景图，按这条视频生成 3 支不同动作 13 秒 HappyWan 720P，配原装音乐并上传回 Lark` | 自动拉图 → 写 3 套差异化提示词 → `ego-browser` 提单并拉回成片 → 逐帧质检 → 无损合成原装音乐（保留 V1 + 输出 V2 BGM）→ 归档回 Lark 4 张表 |
-| **⑧ 批量拆解 `./refs/` 目录** | 视频放入工作区 `./refs/` | `/video-reverse-replicate 批量反推 ./refs/ 并生成 tasks.md` | 逐条归档 `./reverse/[视频名]/`，生成 `tasks.md` 后停下待你确认费用 |
+| **⑥ 免视频直调 `模版11` 一品三搭** | `下装(@图片1)` + `模特(@图片2)` | `用模版11（一裤三穿），做 13 秒 HappyWan 720P` | `0–1s` 三连爆闪剧透钩子 + 3 套不同风格叠穿 + 3 次无头裤型/腰头大特写，`75°` 侧身回眸防转背穿帮（[案例 9](../examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md)） |
+| **⑦ 免视频直调 `模版12` 原材溯源形变（`v1.9` 新增·免模特）** | **仅上传 `1张商品图(@图片1)`**（无需模特图！） | `用模版12，材质是华夫格，生成 HappyWan 9:16 15秒 720P`（或 `用模版12 公羊开场版`） | 自动匹配 4 大材质源头（棉铃/公羊/蚕茧）→ 纺纱绕锭 → 织布分裁片 → 成衣与波浪/内衬质感秀 → 叠装防尘袋；黑衣自动切浅燕麦灰台面防糊边（[案例 10](../examples/case10_template12_raw_material_morph_ad.md)） |
+| **⑧ 全自动 ReelSmart 生片 + 原装音乐 + 传 Lark** | TikTok 链接 + 指定 Lark `PRODUCT` 行号（如 `第31,32,33行`） | `去 Lark 提取第 31,32,33 产品/模特/背景图，按这条视频生成 3 支不同动作 13 秒 HappyWan 720P，配原装音乐并上传回 Lark` | 自动拉图 → 写 3 套差异化提示词 → `ego-browser` 提单并拉回成片 → 逐帧质检 → 无损合成原装音乐（保留 V1 + 输出 V2 BGM）→ 归档回 Lark 4 张表 |
+| **⑨ 批量拆解 `./refs/` 目录** | 视频放入工作区 `./refs/` | `/video-reverse-replicate 批量反推 ./refs/ 并生成 tasks.md` | 逐条归档 `./reverse/[视频名]/`，生成 `tasks.md` 后停下待你确认费用 |
 
 ---
 

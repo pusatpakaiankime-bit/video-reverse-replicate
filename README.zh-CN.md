@@ -1,4 +1,4 @@
-# 🎬 `video-reverse-replicate` (`v1.8.0`) — 爆款视频帧级反推与任意产品/模特零翻车复刻 Skill
+# 🎬 `video-reverse-replicate` (`v1.9.0`) — 爆款视频帧级反推与任意产品/模特零翻车复刻 Skill
 
 <p align="center">
   <b>简体中文</b> ｜ <a href="./README.en.md">English</a> ｜ <a href="./README.md">中英双语主页 (Bilingual)</a> ｜ <a href="./docs/tutorial.zh-CN.md">📖 保姆级图文教程</a>
@@ -6,11 +6,19 @@
 
 ![全流程视觉展示](./assets/visual_showcase_comparison.jpg)
 
-**`video-reverse-replicate` (`v1.8.0`)** 是一款专为 **Google Antigravity** 打造的全局 AI 视频拆解与零翻车商品复刻技能，深度适配 **即梦 Seedance 2.5**、**ReelSmart (`HappyWan` / `Seedance 2.5`)** 以及 **Google Flow / `Google Omni 1.2 Flash`** 单次 15 秒纯正向直出，并内置 **对标原装音乐无损合成（V1+V2）** 与 **Lark / Google Drive / 中台归档闭环**。
+**`video-reverse-replicate` (`v1.9.0`)** 是一款专为 **Google Antigravity** 打造的全局 AI 视频拆解与零翻车商品/穿搭复刻技能，深度适配 **即梦 Seedance 2.5**、**ReelSmart (`HappyWan` / `Seedance 2.5`)** 以及 **Google Flow / `Google Omni 1.2 Flash`** 单次 15 秒纯正向直出，现已内置 **12 大爆款模版（含首个免模特纯商品原材形变广告 `模版12`）**、**4 张无字空镜底座**、**对标原装音乐无损合成（V1+V2）** 与 **Lark / Google Drive / 中台归档闭环**。
 
 ---
 
-## 🔥 `v1.8` 全新升级：11 大内置爆款模版 + 第 4 张无字空镜底座 + 演示视频与双语保姆级教程
+## 🧶 `v1.9` 重磅新增：`模版12` 免模特纯商品高奢大片（原材溯源一镜到底物理形变 · 4 大材质路由）
+
+![模版12 原材溯源一镜到底 8 格分镜海报](./assets/template12_raw_material_morph_storyboard.jpg)
+
+- **`模版12` / `原材溯源形变` / `一物变衣`（`v1.9` 新增）**：全库首个**免模特、仅传 1 张商品图（`@图片1`）直出**的 `15s`（`0` 硬切一镜到底 7 段形变）高奢品牌广告模板！源自小红书爆款《一只羊变成一件大衣》，升级内置 **`12A` 棉感华夫格/针织（棉铃绽放→双纱锭织 3D 华夫格→波浪旋涡肌理秀）**、**`12B` 羊毛大衣（公羊原味版 + 反差萌一键替换开场）**、**`12C` 丹宁/灯芯绒裤装** 与 **`12D` 桑蚕丝/缎面裙衫** 4 大材质智能路由，配套**深色商品浅燕麦灰台面反差自适应**（防黑衣糊边）与多视图商品卡去圆框去字保护！（详见 [案例 10](./examples/case10_template12_raw_material_morph_ad.md)）
+
+---
+
+## 🔥 `v1.8` 王牌：11 大内置模版 + 第 4 张无字空镜底座 + 演示视频与双语保姆级教程
 
 ![模版10与模版11 5格真机成片展示](./assets/templates_10_11_fluted_studio_and_1item3ways.jpg)
 
@@ -76,7 +84,7 @@
 ```powershell
 # Windows PowerShell 全新安装
 git clone https://github.com/pusatpakaiankime-bit/video-reverse-replicate.git "$HOME\.gemini\config\skills\video-reverse-replicate"
-# 已有旧版升级至 v1.8.0
+# 已有旧版升级至 v1.9.0
 git -C "$HOME\.gemini\config\skills\video-reverse-replicate" pull
 ```
 
