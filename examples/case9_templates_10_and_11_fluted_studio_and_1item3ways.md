@@ -4,6 +4,13 @@
 
 ![Templates 10 & 11 5-Panel Real Output Showcase](../assets/templates_10_11_fluted_studio_and_1item3ways.jpg)
 
+![Templates 10 & 11 Live Motion Preview](../assets/templates_10_11_preview.gif)
+
+> 🎬 **Bundled Lightweight Demo MP4s (Clean V1 Foley-Only Renders)**:
+> - `Template 10A` (Long-Hair + Black Tote + Wide Black Trousers): [`examples/demo_video/template10A_fluted_studio_tote_demo.mp4`](./demo_video/template10A_fluted_studio_tote_demo.mp4) (`0.83 MB`)
+> - `Template 10B` (Hijab Model + Curved Shoulder Bag + Oatmeal Wide Trousers): [`examples/demo_video/template10B_fluted_studio_hijab_demo.mp4`](./demo_video/template10B_fluted_studio_hijab_demo.mp4) (`0.84 MB`)
+> - `Template 11` (Centered-Rack `1 Item 3 Ways` Corduroy Straight Loose Pants): [`examples/demo_video/template11_1item3ways_corduroy_demo.mp4`](./demo_video/template11_1item3ways_corduroy_demo.mp4) (`0.97 MB`)
+
 ---
 
 ## 一、`模版10` 极简黑白格栅柜工作室实战（`720P · 13s · 3 图锁定` · `HappyWan 经济版`）
@@ -67,4 +74,39 @@ ffmpeg -y -i V1.mp4 -i source_full_music.mp3 \
 # 3. 合成后再次严格解码 + 响度检测
 ffmpeg -v error -xerror -i V2-BGM.mp4 -f null -
 ffmpeg -i V2-BGM.mp4 -af volumedetect -f null -
+```
+
+---
+
+## 四、Google Flow / `Omni 1.2 Flash` Pure-Positive English Single-Pass Editions
+
+### 4.1 `Template 10A` English Edition (`13s` · Fluted-Cabinet Studio · Burgundy-Navy Waffle Knit + Ivory Wide Trousers)
+
+```text
+Vertical 9:16 real-life mirror-selfie Fit Check video featuring a single solo young Southeast/East Asian woman from the model portrait standing alone in the exact minimalist monochrome fluted-cabinet studio from the background reference plate, total duration 13 seconds with 3 crisp coaxial hard cuts (A Full-Body Wide -> B 1.18x Medium Close-Up -> C Full-Body Wide), completely locked eye-level mirror framing with zero shake or zoom. Studio space stays 100% consistent throughout: floor-to-ceiling sheer white pleated curtain on the left, matte black curved bouclé lounge chair at back-left, pale warm-grey matte wall, matte black vertical fluted low cabinet on the right topped with plain unbranded black-and-white hardcover book spines, framed black-and-white Bauhaus geometric abstract wall art with zero text or numbers, seamless light micro-cement floor, and soft diffused 5200K left daylight casting a gentle natural floor shadow. The solo presenter matches the model portrait faithfully: voluminous side-parted dark brown wavy long hair cascading over both shoulders, radiant natural blush makeup, delicate small gold hoop earrings, unobstructed face with no headwear and no eyewear. Wearing the exact vintage burgundy-wine and deep midnight-navy curved color-block waffle-knit long-sleeve crewneck top from the product reference sheet (3D square waffle knit texture throughout, smooth curved seam arching across chest and upper sleeves, ribbed burgundy crewneck, deep navy cuffs, and loose untucked hem draping naturally over the upper hips), paired with high-waisted double-pleated creamy ivory wide-leg tailored trousers flowing smoothly over flats, holding a silver smartphone naturally near her left cheek for a mirror selfie with an unbranded structured matte black tote hooked securely on her left forearm.
+
+0.0s-4.2s (Shot 1 · A Full-Body Wide): Standing centered on the light micro-cement floor smiling warmly into the mirror. 0.0s-1.8s right fingertips lightly pinch and gently showcase the loose deep-navy waffle-knit side hem before releasing; 1.8s-4.2s right hand rests gracefully on her right hip while her right foot steps slightly across forward-left to elongate her silhouette.
+4.2s-8.6s (Shot 2 · B 1.18x Coaxial Medium Close-Up): Crisp coaxial punch-in magnifying the fine 3D waffle-knit texture, burgundy crewneck ribbing, and curved burgundy-to-navy seam across chest and upper sleeves. 4.2s-6.4s right fingertips gently touch her burgundy crewneck collarbone before gliding back down to her waist; 6.4s-8.6s soft relaxed shoulder sway with a warm tilted-head smile.
+8.6s-13.0s (Shot 3 · C Full-Body Wide Finale): Crisp coaxial cut back to the identical full-body framing showing the burgundy-navy waffle top and flowing ivory wide-leg trousers head to toe. 8.6s-10.6s graceful half-step to the right letting the ivory trousers ripple softly, returning to center; 10.6s-13.0s right hand rises near her chest for a gentle casual wave with a bright natural smile hold.
+
+Natural quiet studio ambience only: faint room tone, subtle waffle-knit fabric rustle when pinching the hem and touching the collar, and soft flat-shoe steps on smooth micro-cement floor; zero background music and zero spoken dialogue.
+```
+
+### 4.2 `Template 11` English Edition (`13s` · Centered-Rack Studio · `1 Item 3 Ways` Black Corduroy Straight Loose Pants)
+
+```text
+Vertical 9:16 real-life fashion styling tutorial video ("1 Item 3 Ways") featuring a single solo young Southeast Asian hijabi woman from the model portrait standing centered in a bright minimalist studio, total duration 13 seconds with 10 crisp hard cuts across fixed low eye-level tripod full-body wide, headless neck-to-shoe trouser close-up, and waist-to-thigh macro angles, zero camera movement, completely free of text captions or watermarks. Studio backdrop stays 100% locked throughout: pale warm-taupe matte vertically ribbed wall panels, centered wide chrome rolling garment rack neatly hung with monochrome coats and skirts, smooth pale grey-beige wood floor, even soft 5200K diffused daylight. The solo presenter matches the model portrait faithfully: dusty rose-taupe draped chiffon hijab fully covering all hair with one long tail resting over her left chest, small gold-and-pearl drop earring, delicate fine gold necklace, bright friendly smile, modest long sleeves covering arms and waist throughout. Every look features the exact same jet-black fine-wale cotton corduroy high-waisted straight-cut loose-fit pants from the product reference sheet: full-circumference multi-stitch gathered elastic high waistband with a front cream flat cotton drawstring bow, side slant pockets, matte vertical corduroy ribs, and relaxed straight full-length legs draping cleanly over shoes.
+
+0.0s-1.2s (Shot 1 · 3-Look Rapid Flash Teaser): Coaxial 0.4s hard-cut flash preview of Look 1 (tucked dusty-pink collared shirt + black tote), Look 2 (cream rib top + waist-cropped mocha suede jacket), and Look 3 (white collared shirt + waist-cropped charcoal denim vest), all wearing the exact black corduroy loose pants.
+1.2s-2.6s (Shot 2 · Look 1 Wide): Wearing the portrait-matched tucked dusty-pink collared shirt fully exposing the gathered elastic waistband and cream drawstring bow, matte black leather tote on left shoulder, chunky black loafers; gently smoothing her hijab drape with a warm smile.
+2.6s-3.8s (Shot 3 · 1st Headless Neck-to-Shoe Bottoms Close-Up): Both hands tucked cleanly inside side slant pockets shifting weight gently to highlight vertical corduroy wales, cream drawstring bow, and straight puddle hem.
+3.8s-5.3s (Shot 4 · Look 1 Dual-Beat Pose): 3.8s-4.5s folded arms gentle tilt; 4.5s-5.3s right hand steady on bag strap with a playful rear right-foot kick showing relaxed drape.
+5.3s-6.7s (Shot 5 · Look 2 Wide): Instant swap to tucked cream fine-rib top layered under an open waist-cropped mocha suede collared jacket (cleanly above the cream drawstring), pale taupe shoulder bag, retro sneakers; angled 20 degrees smoothing the collar.
+6.7s-8.0s (Shot 6 · 2nd Waist-to-Thigh Ultra Close-Up): Fingertips lightly brush both sides of the gathered corduroy waistband around the cream drawstring bow before slipping into side slant pockets.
+8.0s-9.3s (Shot 7 · Look 2 75-Degree Side Profile Look-Back): Turned 75 degrees right with both hands inside side pockets glancing smoothly back over her shoulder at the lens, showcasing straight loose side drape.
+9.3s-10.7s (Shot 8 · Look 3 Wide): Instant swap to tucked crisp white collared shirt under a waist-cropped dark charcoal denim vest, grommet-strap black crescent bag, chunky black boots; arms folded cutting to one hand on strap and one in pocket with a front step.
+10.7s-11.8s (Shot 9 · 3rd Headless Neck-to-Shoe Bottoms Close-Up): Both hands tucked cleanly in side slant pockets swaying gently to showcase straight corduroy drape.
+11.8s-13.0s (Shot 10 · Playful Lean-In Finale): 11.8s-12.4s leaning slightly forward with a bright playful smile; 12.4s-13.0s standing tall with both hands in corduroy pockets beaming confidently at the lens.
+
+Natural quiet studio ambience only: faint room tone, light footsteps on matte wood floor, gentle corduroy fabric rustle when slipping hands into pockets, and subtle bag-strap movement; zero background music and zero spoken dialogue.
 ```

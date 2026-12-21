@@ -31,9 +31,13 @@
 
 ![Templates 10 & 11 5-Panel Real Output Showcase](./assets/templates_10_11_fluted_studio_and_1item3ways.jpg)
 
-> 📄 **查看 `模版10` & `模版11` 完整实战（含 720P 13s 华夫格长发托特包 `1342–1344`、头巾肩带版 `1340–1341`、灯芯绒一裤三穿 `1324–1326` 及无损原声配乐命令）(`Case 9`)**：
+![Templates 10 & 11 Live Motion Preview](./assets/templates_10_11_preview.gif)
+
+> 📄 **查看 `模版10` & `模版11` 完整双语实战（含中文 HappyWan / Seedance 提示词 + 英文 Flow / Omni 1.2 Flash 纯正向版 + 无损原声配乐命令）(`Case 9`)**：
 > 👉 [**`examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md`**](./examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md)
 > 🖼️ **第 4 张内置无字空镜底座（`@图片3`）**：[**`resources/fluted_cabinet_studio_bg_1080x1920.png`**](./resources/fluted_cabinet_studio_bg_1080x1920.png)
+> 🎬 **内置轻量无音乐 V1 演示视频下载播放（`examples/demo_video/`）**：
+> - [`template10A_fluted_studio_tote_demo.mp4`](./examples/demo_video/template10A_fluted_studio_tote_demo.mp4) (`0.83 MB` · 模版 10A 托特包长发版) ｜ [`template10B_fluted_studio_hijab_demo.mp4`](./examples/demo_video/template10B_fluted_studio_hijab_demo.mp4) (`0.84 MB` · 模版 10B 理肩带头巾版) ｜ [`template11_1item3ways_corduroy_demo.mp4`](./examples/demo_video/template11_1item3ways_corduroy_demo.mp4) (`0.97 MB` · 模版 11 一裤三穿) ｜ [`template9_spin_transform_demo.mp4`](./examples/demo_video/template9_spin_transform_demo.mp4) (`1.30 MB` · 模版 9 转身秒换装)
 
 ---
 

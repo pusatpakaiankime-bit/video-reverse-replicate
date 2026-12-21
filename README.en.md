@@ -10,9 +10,13 @@
 
 ---
 
-## 🔥 New in `v1.8`: 11 Flagship Presets (`Template 10` Fluted-Cabinet Studio + 4th Plate & `Template 11` `1 Item 3 Ways`) + Lossless BGM & Archiving Loop
+## 🔥 New in `v1.8`: 11 Flagship Presets (`Template 10` Fluted-Cabinet Studio + 4th Plate & `Template 11` `1 Item 3 Ways`) + Demo Videos & Bilingual Tutorials
 
 ![Templates 10 & 11 5-Panel Real Output Showcase](./assets/templates_10_11_fluted_studio_and_1item3ways.jpg)
+
+![Templates 10 & 11 Live Motion Preview](./assets/templates_10_11_preview.gif)
+
+- **Bundled Lightweight Demo Videos (Copyright-Safe V1 Foley Previews)**: [`Template 10A Long-Hair Tote`](./examples/demo_video/template10A_fluted_studio_tote_demo.mp4) · [`Template 10B Hijab Strap`](./examples/demo_video/template10B_fluted_studio_hijab_demo.mp4) · [`Template 11 1-Item-3-Ways`](./examples/demo_video/template11_1item3ways_corduroy_demo.mp4) · [`Template 9 Spin-to-Transform`](./examples/demo_video/template9_spin_transform_demo.mp4) · [`Template 1 Reference Clip`](./examples/demo_video/reference_video.mp4)
 
 - **`Template 10` (`模版10` / `格栅柜对镜` — `v1.8` NEW)**: Minimalist Monochrome Fluted-Cabinet Studio `A→B→A` coaxial mirror-selfie Fit Check (`13s`, 3 cuts, zero back turns) bundled with the **4th text-free studio plate** [`resources/fluted_cabinet_studio_bg_1080x1920.png`](./resources/fluted_cabinet_studio_bg_1080x1920.png). Includes **`10A` 3-Action Tote-Bag Batch Matrix**, **`10B` Strap-Adjust → `1.22×` Fabric Macro → Hijab/Hair Touch**, and **`10C` Minimal Sway**—field-tested at 720P 13s on both long-hair and hijabi models! ([Case 9](./examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md))
 - **`Template 11` (`模版11` / `一品三搭` — `v1.8` NEW)**: Warm Ribbed-Wall Centered-Rack Studio **`0–1s` 3-Look Flash Teaser + `How to Style / 1 Item 3 Ways` + 3× Headless Bottoms/Waistband Close-Ups** (`13s/15s`, 10–12 cuts), field-tested on loose straight-cut corduroy trousers. ([Case 9](./examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md))

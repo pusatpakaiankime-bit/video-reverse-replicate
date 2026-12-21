@@ -10,9 +10,13 @@
 
 ---
 
-## 🔥 `v1.8` 全新升级：11 大内置爆款模版 + 第 4 张无字空镜底座 + 原装音乐无损合成与 Lark 归档闭环
+## 🔥 `v1.8` 全新升级：11 大内置爆款模版 + 第 4 张无字空镜底座 + 演示视频与双语保姆级教程
 
 ![模版10与模版11 5格真机成片展示](./assets/templates_10_11_fluted_studio_and_1item3ways.jpg)
+
+![模版10与模版11 动态预览](./assets/templates_10_11_preview.gif)
+
+- **内置轻量演示视频（V1 无第三方音乐，直接下载播放）**：[`模版10A 托特包长发版`](./examples/demo_video/template10A_fluted_studio_tote_demo.mp4) · [`模版10B 头巾肩带版`](./examples/demo_video/template10B_fluted_studio_hijab_demo.mp4) · [`模版11 一裤三穿`](./examples/demo_video/template11_1item3ways_corduroy_demo.mp4) · [`模版9 转身秒换装`](./examples/demo_video/template9_spin_transform_demo.mp4) · [`模版1 原始参考视频`](./examples/demo_video/reference_video.mp4)
 
 - **`模版10` / `格栅柜对镜`（`v1.8` 新增）**：源自 TikTok `@_outfitalesha_` 2026 新布景爆款，附第 4 张零文字空镜底座 [`resources/fluted_cabinet_studio_bg_1080x1920.png`](./resources/fluted_cabinet_studio_bg_1080x1920.png)（彻底剔除 `505`/`ESSENTIALS` 乱码），内置 **`10A` 挽托特包 3 动作防同质化变体**、**`10B` 理肩带→`1.22×` 近景秀华夫格→抚头巾/撩发** 与 **`10C` 极简换重心**，全程 0 背转、头巾/长发通吃！（详见 [案例 9](./examples/case9_templates_10_and_11_fluted_studio_and_1item3ways.md)）
 - **`模版11` / `一品三搭`（`v1.8` 新增）**：暖米灰竖纹墙 + 居中银色滚轮挂衣架工作室，第 0 秒直接穿着主推下装通过 **`0–1s` 三连闪现剧透钩子** + **3 次无头下装/腰头大特写**打透卖点（已实测灯芯绒直筒宽松长裤 `1324–1326`）。
