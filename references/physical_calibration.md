@@ -92,7 +92,7 @@
      ffmpeg -y -i V1.mp4 -i source_full_music.mp3 -map 0:v:0 -map 1:a:0 -c:v copy -af "afade=t=out:st={dur-0.28}:d=0.26" -c:a aac -b:a 192k -ar 44100 -ac 2 -shortest -movflags +faststart V2-BGM.mp4
      ```
    - 合成后再跑一次 `-xerror` + `volumedetect` 复核，并在交付与归档备注中如实标明 **`AI 待审样片，禁作销售版`** 与 **`音乐商用权未核`**。
-3. **Lark《TIKTOK 视频》非破坏性归档与按需多端同步规范**：
-   - **按当次指令范围推送**：用户只要求传 Lark 时仅同步 Lark；明确要求三端时再同步 Google Drive 与 KM Fashion 中台。
-   - **`PRODUCT` 新增 `C` 列 `BACKGROUND` 与非破坏性多版本追加**：列位对应 `A=product | B=model | C=BACKGROUND | D=video | E=video1 | F=MV | G=D列提示词 | H=E列提示词 | I=F列配乐剪辑 | J=Drive文件名 | K=Drive文件夹与中台`。若同一产品行 `D` 列已有历史版本（如头巾版），新版本（如长发托特包版）V1 写入空白的 `E`/`H` 列，V2 在读取原 `F`/`I` 富文本后**非破坏性追加**新链接，严禁覆盖旧版本！
-   - **动态扫描空行 + 全表回读校验**：写入 `视频截图`、`对标教学`、`提示词全文` 前必动态扫描下一个空行，写完嵌入首帧与参考图、扩展表头筛选并全表回读断言校验。
+3. **三端同步归档默认必做规范（KM Fashion 中台 + Google Drive + Lark，《`v1.9.1`》强制闭环）**：
+   - **默认全推三端**：每批视频完成后**必须同时上传并交叉回链 KM Fashion 视频中台、Google Drive（`中台同步/在用` + `AI VIDEO` 及 `D:\video\`）与 Lark 双工作簿（`「TIKTOK 视频」` + `「视频中台 · D盘视频」`）**；仅当用户明确指示跳过某个平台时才例外。
+   - **`PRODUCT` 新增 `C` 列 `BACKGROUND` 与非破坏性多版本追加**：列位对应 `A=product | B=model | C=BACKGROUND | D=video | E=video1 | F=MV | G=D列提示词 | H=E列提示词 | I=F列配乐剪辑 | J=Drive文件名 | K=Drive文件夹与中台`。若同一产品行 `D` 列已有历史版本（如头巾版），新版本（如长发托特包版）V1 写入空白的 `E`/`H` 列，V2 与 Drive/中台链接在读取原 `F`/`I`、`J`/`K` 富文本后**非破坏性追加**，严禁覆盖旧版本！
+   - **动态扫描空行 + 双工作簿全表回读校验**：写入 `视频截图`、`对标教学`、`提示词全文` 前必动态扫描下一个空行，写完嵌入首帧与参考图、扩展表头筛选、回填 `「视频中台 · D盘视频」` 对应 `JM` 行 `K:M`/`Q:T` 并做双表回读断言校验。

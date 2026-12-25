@@ -3,7 +3,7 @@ name: video-reverse-replicate
 description: >-
   反推爆款参考视频或改写现成AI视频提示词/分镜脚本，并无缝替换为用户自己的任意产品图与模特图（适配 Seedance 2.5、ReelSmart HappyWan、Google Flow / Omni 1.2 Flash 等视频生成模型），支持无损合成对标原装音乐与 Lark/Google Drive/中台归档。当用户上传参考视频、粘贴现成视频提示词要求“反推提示词”“拉片拆解”“复刻视频”“把这个提示词换成我的产品/模特”“用模版1~12”“原材溯源/一物变衣/棉花变华夫格/一羊变大衣”，或要求直接到 ReelSmart 生成视频、配原装音乐、同步上传 Lark/中台、适配 Flow/OmniFlash、对 ./refs/ 目录进行批量视频反推时激活此技能。
 metadata:
-  version: "1.9.0"
+  version: "1.9.1"
 ---
 
 # 爆款视频反推、现成提示词改款与零翻车产品/模特复刻（Video Reverse & Replicate v1.9）
@@ -94,7 +94,7 @@ metadata:
 
 ---
 
-### 第六步：ReelSmart 自动化直连出片、原装音乐无损合成与多端归档闭环（`v1.8` 升级）
+### 第六步：ReelSmart 自动化直连出片、原装音乐无损合成与三端必传归档闭环（`v1.9.1` 固化默认三端）
 1. **本地归档**：自动保存至工作区 `./reverse/[名称]/`（无活跃工作区存至 `C:\Users\user\.gemini\antigravity\scratch\video-reverse\reverse\[名称]\`），附 `file:///` 链接。
 2. **ReelSmart 平台直连出片（当用户指定到 ReelSmart / 用 `HappyWan` 或 `Seedance 2.5` 生成视频时）**：
    - 调用 `ego-browser` 打开 `https://reelsmart.my/zh-CN/image-gen?mode=video`，先核对 `/api/available-models?category=video&grid=1` 确认目标模型、线路（`经济版` / `稳定版`，遇 `经济版暂不可用` 或 `409 MARGIN_GUARD` 立刻汇报 0 扣费原因，绝不擅自换贵规格）、分辨率、画幅 `9:16`、整数秒数及积分费用；**任何产生扣费的外部生成请求前必须先获用户授权确认**。
@@ -104,7 +104,9 @@ metadata:
    - 当用户要求配对标原装音乐时，**永远保留 V1 无配乐原片留档**，另行无损合成 V2 原声版：
      `ffmpeg -y -i V1.mp4 -i source_full_music.mp3 -map 0:v:0 -map 1:a:0 -c:v copy -af "afade=t=out:st={dur-0.28}:d=0.26" -c:a aac -b:a 192k -ar 44100 -ac 2 -shortest -movflags +faststart V2-BGM.mp4`
      （`-c:v copy` 视频流零重编码零画质损失，合成后再过一遍 `-xerror` + `volumedetect` 校验）。
-4. **Lark / Google Drive / KM Fashion 中台按需同步归档**：
-   - **严格按用户当次指定范围推送**（只提 Lark 就只推 Lark，提到三端才同步 Google Drive 与中台）。
-   - 归档至 **Lark《TIKTOK 视频》** 时：动态扫描空行防并行冲突；适配 `PRODUCT` 表 `A=product / B=model / C=BACKGROUND / D=video / E=video1 / F=MV / G=D列提示词 / H=E列提示词 / I=F列配乐剪辑` 列结构，**严禁覆盖既有历史记录**（若 `D` 列已占则 V1 写 `E`/`H` 列，V2 在 `F`/`I` 列非破坏性追加富文本链接）；同步归档 `视频截图`（嵌首帧图+扩筛选）、`对标教学`（扩筛选）与 `提示词全文`（提交原文/复核参数/配乐记录+嵌参考图），**写完必做全表回读校验**，并如实标注 **`AI 待审样片，禁作销售版`** 与 **`音乐商用权未核`**。
+4. **三端同步归档默认必做（KM Fashion 中台 + Google Drive + Lark，`v1.9.1` 固化规则）**：
+   - **默认规则：每批视频生成并完成原装音乐无损合成（V1+V2）后，默认必须完整同步至「KM Fashion 视频中台 + Google Drive + Lark」三端**（仅在用户明确排除某一平台时才跳过该平台）：
+     1. **KM Fashion 视频中台（`https://reelsmart-video-hub.kisscris.chatgpt.site/`）**：通过 `ego-browser` 去重校验 `/api/dashboard` 后将 V2 成片与 `128px` 封面提交 `/api/submissions/owner-new`，获取 `JM-YYYY-MM-DD-xxxx` 编号并验证 `HEAD 200` / `Range 206`；
+     2. **Google Drive & `D:\video\`**：同步写入 `G:\My Drive\ReelSmart 成片原片\中台同步\在用\`（保留 `{JM}-R{row}-{tid}-HappyWan生成原片-留档.mp4` + `{JM}-v1.mp4`）、`G:\My Drive\CK GRAPHIC DESIGN\AI VIDEO\{JM}.mp4` 与 `D:\video\{JM}.mp4`，读取 `:user.drive.id` 获取真实文件分享链接；
+     3. **Lark 双工作簿联动（`「TIKTOK 视频」` + `「视频中台 · D盘视频」`）**：动态扫描空行防并行冲突；适配 `PRODUCT` 表 `A=product / B=model / C=BACKGROUND / D=video / E=video1 / F=MV / G=D列提示词 / H=E列提示词 / I=F列配乐剪辑 / J=Drive文件名 / K=Drive文件夹与中台` 列结构，**严禁覆盖既有历史记录**（若 `D` 列已占则 V1 写 `E`/`H` 列，V2 在 `F`/`I`、`J`/`K` 列非破坏性追加富文本链接）；同步归档 `视频截图`（嵌首帧图+扩筛选）、`对标教学`（扩筛选）、`提示词全文`（原文/复核/配乐+嵌参考图）并回填 `「视频中台 · D盘视频」` 对应 `JM` 行的 `K:M` 与 `Q:T`；**写完必做双表回读校验**，并如实标注 **`AI 待审样片，禁作销售版`** 与 **`音乐商用权未核`**。
 5. **批量模式（`./refs/`）**：逐条反推后汇总生成 `tasks.md`。

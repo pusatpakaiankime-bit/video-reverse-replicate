@@ -161,9 +161,9 @@ ffmpeg -y -i V1.mp4 -i source_full_music.mp3 \
 ```
 Run a second `-xerror` + `volumedetect` pass on `V2-BGM.mp4`, and always label outputs honestly as **`AI draft pending review — not for direct sales use`** and **`Commercial music license unverified`**.
 
-### 7.3 Non-Destructive Lark Archiving & Scoped Multi-Platform Sync
-- Sync only to the platforms explicitly requested for that batch (Lark-only vs. Lark + Google Drive + Video Hub).
-- Respects Lark `PRODUCT`'s `C=BACKGROUND` column offset, never overwrites existing historical versions (writes secondary V1s to empty `E`/`H` and non-destructively appends new V2 links into `F`/`I`), dynamically scans next empty rows across all tabs, embeds opening & reference images, extends filters, and runs 100% readback assertions.
+### 7.3 Mandatory Three-Platform Sync Loop (KM Fashion Video Hub + Google Drive + Lark)
+- **All 3 Platforms by Default (`v1.9.1`)**: After QA and lossless original-audio muxing, every finished batch is uploaded and cross-linked by default to **KM Fashion Video Hub (`JM-` IDs)**, **Google Drive (`中台同步/在用` V1+V2 + `AI VIDEO` + `D:\video\`)**, and **both Lark workbooks (`「TIKTOK 视频」` + `「视频中台 · D盘视频」`)**.
+- Respects Lark `PRODUCT`'s `C=BACKGROUND` column offset, never overwrites existing historical versions (writes secondary V1s to empty `E`/`H` and non-destructively appends new V2/Drive/Hub links into `F`/`I` and `J`/`K`), dynamically scans next empty rows across all tabs, embeds opening & reference images, extends filters, enriches `「视频中台 · D盘视频」`, and runs 100% dual-workbook readback assertions.
 
 ---
 
